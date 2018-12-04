@@ -83,7 +83,7 @@ some_other_table.counter = counter
 _**[TEST 12: table insert][t12.1]**_
 When inserting items into a table, it's common to use `table.insert`, but this is extremely slow. If you're in a loop, keep a counter and directly set it with: `my_table[current_counter]`. If you want to append an item to a table without a loop, use: `my_table[#my_table + 1]`
 
-Note: In redmew's testing, the assertion about setting directly `my_table[current_counter]` was confirmed, however when appending `my_table[#my_table + 1]` showed no benefit over `table.insert`
+Note: In redmew's testing, the assertion about creating tables using the counter `my_table[current_counter]` was confirmed. When appending, using `my_table[#my_table + 1]` showed no benefit over `table.insert`
 
 _**[TEST 12: table create][t12.2]**_
 When creating a table, lua does some smart memory allocating as it knows ahead of time what the size should be. It's wise to avoid using custom indexes, but it's also important to combine the creation of the array and setting the values. If you know ahead of time what the size will be and this is static, reserve some slots.
