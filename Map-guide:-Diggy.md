@@ -20,35 +20,25 @@ fast as you can. Letting the cave collapse _will_ destroy structures below it! T
 place a wall every 4th tile. Using stone paths and concrete will increase this to 5 tiles while refined concrete will
 make it 6.
 
-## How to start Diggy for Single-player mode
+## How to start Diggy
 
 #### Step 1
-Download the zip file from
-[https://github.com/Valansch/RedMew/archive/develop.zip](https://github.com/Valansch/RedMew/archive/develop.zip)
+Download the [latest release](https://github.com/Refactorio/RedMew/releases/latest) of Diggy.
 
 #### Step 2
-- **Windows**: extract the the zip file into `%appdata%\Factorio\Scenarios\Diggy`
-- **MacOS**: extract the the zip file into `~/Library/Application Support/factorio/Scenarios/Diggy`
-- **Linux**: extract the the zip file into `~/.factorio/scenarios/Diggy`
-
-Make sure it's called Diggy and there's a `control.lua` in the root of that directory.
+- **Windows**: extract the `Diggy` folder inside the zip file into `%appdata%\Factorio\Scenarios\`
+- **MacOS**: extract the `Diggy` folder inside the zip file into `~/Library/Application Support/factorio/Scenarios/`
+- **Linux**: extract the `Diggy` folder inside the zip file into `~/.factorio/scenarios/`
 
 > _Note_: these locations are based on the default configuration [defined by
 factorio](https://wiki.factorio.com/Application_directory). If your installation is not default, you have to find your
 scenarios directory in another way.
 
 #### Step 3
-Open `map_layout.lua` in that directory and look for `--require "map_gen.combined.diggy"`.
-Change this to `require "map_gen.combined.diggy"`, by removing the double dashes.
-
-#### Step 4
 In factorio start either a local or online game via Scenarios. Select `Diggy` under
 `User scenarios` and start it up.
 
-> _Note:_ Downloading the latest version might not always be a functional version, please consult on discord for a
-working version if this is the case.
-
-#### Step 5 (optional)
+#### Step 4 (optional)
 Diggy is designed to work for at least 15 players online, working together. It's advised to change the configuration
 to adjust the difficulty for your needs. You can find the config in `map_gen/Diggy/Config.lua`. Most options should be
 well-explained. For Single-player it's recommend to enable cheats with modified values. You can change the starting
