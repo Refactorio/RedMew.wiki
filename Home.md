@@ -12,6 +12,10 @@ RedMew is a factorio community hosting servers with unique maps. We use scenario
 
 There are several ways to download and use our maps, these are laid out in [[Using the scenario]]
 
+### Contributing
+
+We love new contributors! If you want to help this project out, check out our [[contributing guide|https://github.com/Refactorio/RedMew/blob/develop/CONTRIBUTING.md]]
+
 ### Getting help
 
 - If you are having technical troubles start by taking a look at the page for [[basic troubleshooting|Basic troubleshooting]]
