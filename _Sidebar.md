@@ -2,7 +2,6 @@
 
 ### About RedMew
 - [[About]]
-- [[Code of conduct]]
 - [[FAQ]]
 
 ### Using RedMew
