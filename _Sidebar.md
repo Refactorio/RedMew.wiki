@@ -18,7 +18,7 @@
 - [[Best practices for performance]]
 - [[Issues workflow]]
 - [[Workflow]]
-- [[Logging and debug]]
+- [[Logging, debugging, and linting]]
 - [[Releasing a new RedMew version]]
 - [[Configuring Stickler]]
 
