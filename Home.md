@@ -1,4 +1,4 @@
-This wiki is currently undergoing creation, changes can and will change drastically
+This wiki is currently undergoing creation, many wiki pages are currently just copies of older documentation. Feel free to contribute in any way you can.
 
 ***
 
