@@ -8,7 +8,7 @@ Welcome to the RedNew wiki! Everyone can contribute to improve it: please **be b
 
 RedMew is a factorio community hosting servers with unique maps. We use scenario code to generate our maps and the extra tools in-game that are not included in vanilla factorio. We have many preset maps but we also hope that our tools are straightforward enough to allow people to remix their own version of a particular map.
 
-### Using RedMew's maps and
+### Using RedMew's maps
 
 There are several ways to download and use our maps, these are laid out in [[Using the scenario]]
 
