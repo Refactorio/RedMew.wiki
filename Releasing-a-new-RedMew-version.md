@@ -1,1 +1,3 @@
-WIP
+Issuing a release of RedMew's code is both easy and encouraged!
+
+When you [[start drafting a release|https://github.com/Refactorio/RedMew/releases/new]] you will need to add a version tag and the title. After that, copy + paste the [[ongoing changelog|https://github.com/Refactorio/RedMew/blob/develop/CHANGELOG.md]] (trying to double check that all meaningful PRs have been included) into the release description. Next is preparing the files needed. For RedMew_Full can use the [[archive zip|https://github.com/Refactorio/RedMew/archive/develop.zip]]. For Diggy, Crashsite, and scenarios you want to issue a distinct archive for you need to change `map_layout.lua` to use the map you're releasing for, then you can run the archive through the save file compressor on RedMew's server to make the release as small as possible.
