@@ -1,8 +1,10 @@
-Run the following upon startup to give bots, armor and items to place the tetris theme tune blueprint.
+Follow the instructions in the [[User guide]] and remove the dashes beside `shape = require "map_gen.presets.tetris"` to have the scenario generate the tetris map.
+
+After the game is loaded, do the following upon startup to give bots, armor and items to place the tetris theme tune blueprint:
 
 Use command /tpmode to teleport to the island to set it up.
 
-This will give you the items you need:
+Running this command will give you the items you need:
 ```lua
 /silent-command
   local player = game.player
@@ -29,18 +31,6 @@ This will give you the items you need:
   player.insert{name="solar-panel", count = 15}
   player.insert{name="accumulator", count = 12}
 ```
-
-This will make them non-griefable if you're standing in the centre of the music island:
-```lua
-/c
-  local pos = game.player.position
-  local area = {{pos.x - 40, pos.y - 80}, {pos.x + 40, pos.y + 80}}
-  for _, e in pairs(game.player.surface.find_entities_filtered {area = area, force = 'player'}) do
-      e.minable = false
-      e.destructible = false
-  end
-```
-
 
 Blueprint for the speaker setup to play the tetris theme:
 ```
