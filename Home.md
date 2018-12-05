@@ -2,7 +2,7 @@ This wiki is currently undergoing creation, many wiki pages are currently just c
 
 ***
 
-Welcome to the RedNew wiki! Everyone can contribute to improve it: please **be bold** with your edits and don't be afraid to participate!
+Welcome to the RedMew wiki! Everyone can contribute to improve it: please **be bold** with your edits and don't be afraid to participate!
 
 ### What is RedMew?
 
