@@ -1,4 +1,4 @@
-Follow the instructions in the [[User guide]] and remove the dashes beside `shape = require "map_gen.presets.tetris"` to have the scenario generate the tetris map.
+Follow the instructions in the [[User guide]] and change the map name to `tetris` to have the scenario generate the tetris map.
 
 After the game is loaded, do the following upon startup to give bots, armor and items to place the tetris theme tune blueprint:
 
