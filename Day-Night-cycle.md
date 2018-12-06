@@ -18,3 +18,5 @@ the *order* of the phases. Ex: morning must be > evening but < dawn
 
 Lastly, the map starts at time tick 0 so if you want to start during full
 daylight you want a dusk > 0
+
+See also: https://wiki.factorio.com/Game-day
