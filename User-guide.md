@@ -9,14 +9,14 @@ The folder structure after extraction should be `scenarios/RedMew`. If you are u
 
 > _Note_: these locations are based on the default configuration [defined by factorio](https://wiki.factorio.com/Application_directory). If your installation is not default, these instructions may not apply.
 
-## Generating maps
-The main method of generating the map of your choice is by opening `map_layout.lua` and removing the two dashes `--` next to the map you want to play.
+## Generating copies of our maps
+The main method of generating the map of your choice is by opening `map_selection.lua` and changing `default` to the name of the map you want to play.
 
 Previews of some maps are available in [map_gen/data/.map_previews](https://github.com/Refactorio/RedMew/tree/develop/map_gen/data/.map_previews).
 
 ### Custom Maps
 
-For those willing to get in a little deeper and experiment, some map presets (and nearly all `shapes`) can also be combined with `entity` modules and/or `misc` modules to create unique variations such as `diagonal_ribbon` with `glitter_ores`. You can experiment with mixing as many modules as you want.
+For those willing to get in a little deeper and experiment you can set the map name to `map_layout` and customize `map_gen/map_layout.lua`. This will allow you to do things like change the ore generation or features of some maps.
 
 ### FactorioMapConverter (Windows only)
 
