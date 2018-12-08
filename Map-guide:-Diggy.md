@@ -1,5 +1,5 @@
 ## Diggy Installation and Configuration
-Diggy is a custom [RedMew](../../README.md) scenario. You start out with nothing but a market, your pick-axe and some
+Diggy is a custom [RedMew](https://github.com/Refactorio/RedMew/blob/develop/README.md) scenario. You start out with nothing but a market, your pick-axe and some
 walls [deep, deep in the mine](https://www.youtube.com/watch?v=ov5pxaIbJlM). The goal is to launch a rocket, but be
 careful, there's not a lot of space and the mine is unstable!
 
