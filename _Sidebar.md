@@ -14,8 +14,3 @@
 - [[Workflow]]
 - [[Logging, debugging, and linting]]
 - [[Configuring Stickler]]
-
-### Map Guides
-- [[Diggy|Map guide: Diggy]]
-- [[Crashsite|Map guide: Crashsite]]
-- [[Tetris|Map guide: Tetris]]
