@@ -1,9 +1,5 @@
 ## [[Home|Home]]
 
-### About RedMew
-- [[About]]
-- [[FAQ]]
-
 ### Contributing
 - [[Build Environment]]
 - [[New Developers' Guide]]
