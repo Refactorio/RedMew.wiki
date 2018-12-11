@@ -13,7 +13,6 @@
 - [[Issues workflow]]
 - [[Workflow]]
 - [[Logging, debugging, and linting]]
-- [[Releasing a new RedMew version]]
 - [[Configuring Stickler]]
 
 ### Map Guides
