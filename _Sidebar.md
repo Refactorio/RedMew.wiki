@@ -4,12 +4,6 @@
 - [[About]]
 - [[FAQ]]
 
-### Using RedMew
-- [[User guide]]
-- [[New scenario]]
-- [[Navigating the config]]
-- [[Navigating map_layout]]
-
 ### Contributing
 - [[Build Environment]]
 - [[New Developers' Guide]]
