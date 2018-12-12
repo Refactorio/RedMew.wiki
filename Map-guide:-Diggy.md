@@ -41,8 +41,7 @@ In factorio start either a local or online game via Scenarios. Select `Diggy` un
 #### Step 4 (optional)
 Diggy is designed to work for at least 15 players online, working together. It's advised to change the configuration
 to adjust the difficulty for your needs. You can find the config in `map_gen/Diggy/Config.lua`. Most options should be
-well-explained. For Single-player it's recommend to enable cheats with modified values. You can change the starting
-items and some pre-defined cheat values (if cheats are enabled) under the `SetupPlayer` config item.
+well-explained.
 
 ## Configuring Diggy
 
