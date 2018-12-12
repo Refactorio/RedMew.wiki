@@ -26,3 +26,35 @@ loaded via `map_layout.lua`. Underneath `--combined--`, add your require: `requi
 
 When making the Pull Request, make sure to comment the require in `map_layout.lua` as by default it should be off. To
 enable debugging and get some extra feedback during development, enable `_DEBUG` in `config.lua`.
+
+Addendum on modules: If you want to add more than 1 entity or terrain module to a map there are special considerations:
+
+1) Entity modules must be added before terrain modules.
+
+2) Multiple modules of the same type should be acted on all at once as a table.
+
+To illustrate both concepts at once:
+
+```lua
+-- Your module tables can be created anywhere in the map file, though usually near the top.
+local entity_modules = {
+    require "map_gen.misc.loot_items",
+    require "map_gen.terrain.mines",
+    require "map_gen.terrain.deathworld",
+    require "map_gen.ores.glitter_ores",
+}
+
+local terrain_modules = {
+    require "map_gen.misc.tris_chunk_grid",
+}
+
+-- Applying the modules should be done immediately before the "return map" line,
+-- after all other modifications to "map" have been made.
+
+map = b.apply_entities(shape, entity_modules) -- applying entities first as a table
+for _, m in pairs(terrain_modules) do -- applying terrain modules second as a table
+    map = b.overlay_tile_land(map, m)
+end
+
+return map -- return map immediately after applying entities and terrain modules
+```
