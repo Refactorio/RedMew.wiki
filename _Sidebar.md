@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Home]]
 
 ### Contributing
 - [[Creating a new scenario]]
