@@ -2,7 +2,7 @@ Contributors to this project use a variety of IDEs for writing code.
 
 VSCode is the most used, but Intellij, and atom are also represented.
 
-For VSCode the following extensions are recommended: LuaCoderAssist, Factorio Lua API autocomplete.
+For VSCode the following extensions are recommended: LuaCoderAssist, Factorio Lua API autocomplete.  
 Bracket Pair Colorizer and GitLens are nice additions as well.
 
 For settings:
