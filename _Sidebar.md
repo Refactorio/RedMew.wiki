@@ -11,16 +11,11 @@
 - [[Navigating map_layout]]
 
 ### Contributing
-- [[Build Environment]]
-- [[New Developers' Guide]]
-- [[Developers' Guide]]
+- [[Creating a new scenario]]
 - [[Styleguide]]
 - [[Best practices for performance]]
-- [[Issues workflow]]
-- [[Workflow]]
 - [[Logging, debugging, and linting]]
-- [[Releasing a new RedMew version]]
-- [[Configuring Stickler]]
+- [[Dev environment]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
