@@ -6,7 +6,6 @@
 
 ### Using RedMew
 - [[User guide]]
-- [[New scenario]]
 - [[Navigating the config]]
 - [[Navigating map_layout]]
 
