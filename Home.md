@@ -10,7 +10,7 @@ RedMew is a factorio community hosting servers with unique maps. We use scenario
 
 ### Using RedMew's maps
 
-There are several ways to download and use our maps, these are laid out in [[Using the scenario]]
+There are several ways to download and use our maps, these are laid out in the [[user guide]]
 
 ### Contributing
 
