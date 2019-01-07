@@ -6,8 +6,8 @@
 
 ### Using RedMew
 - [[User guide]]
-- [[Navigating the config]] (not yet written)
-- [[Navigating map_layout]] (not yet written)
+- [[Navigating the config]] (TODO)
+- [[Navigating map_layout]] (TODO)
 
 ### Contributing
 - [[Creating a new scenario]]
