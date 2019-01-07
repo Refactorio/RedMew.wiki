@@ -1,9 +1,5 @@
 ## [[Home|Home]]
 
-### About RedMew
-- [[About]]
-- [[FAQ]]
-
 ### Using RedMew
 - [[User guide]]
 - [[Navigating the config]] (TODO)
