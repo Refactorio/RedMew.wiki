@@ -2,8 +2,7 @@
 
 ### Using RedMew
 - [[User guide]]
-- [[Navigating the config]] (TODO)
-- [[Navigating map_layout]] (TODO)
+- [[Navigating the config]]
 
 ### Contributing
 - [[Creating a new scenario]]
@@ -15,5 +14,5 @@
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
-- [[Crashsite|Map guide: Crashsite]]
+- ~~[[Crashsite|Map guide: Crashsite]]~~
 - [[Tetris|Map guide: Tetris]]
