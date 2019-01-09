@@ -11,6 +11,7 @@
 - [[Best practices for performance]]
 - [[Logging, debugging, and linting]]
 - [[Dev environment]]
+- [[Factorio Map Converter]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
