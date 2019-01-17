@@ -127,6 +127,16 @@ val's post
 
 -----
 
+Direct connecting to the servers:
+```
+Server 1: redmew.com:34201
+Server 2: redmew.com:34202
+Server 3: redmew.com:34203
+Server 4: redmew.com:34204
+Server 5: redmew.com:34205
+Server 6: redmew.com:34206 -- dev server, not listed in the browser
+```
+
 "What should a ban reason look like?"
 Thankfully, every moderator can look at the full banlist at any time. It should give an idea of what level of detail is expected for a ban to withstand scrutiny. <https://redmew.com/admin/bans>
 If a generic reason is given like "griefing" or "troll", it will likely be reversed if the player appeals.
