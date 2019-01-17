@@ -122,9 +122,18 @@ orange's post
 
 
 ***
-
-val's post
-
+Measures to decrease load on servers with too many biters:
+-Remove all corpses:
+```lua
+/sc for _, corpse in pairs(game.player.surface.find_entities_filtered{type='corpse'}) do corpse.destroy() end
+```
+-kill all units:
+```lua
+game.forces.enemy.kill_all_units()
+```
+-decimate spawners by 20%
+```lua
+/sc for index, enemy in pairs(game.player.surface.find_entities_filtered{force ='enemy'}) do if index %5==0 then enemy.destroy() end end ```
 
 ***
 
