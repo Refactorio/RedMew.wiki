@@ -1,0 +1,116 @@
+The learning curve for becoming an admin can be kinda harsh (figuring out the tools we had and how to use them). This crash course is designed to integrate new staff while acting as a reference for existing staff. Suggestions on what needs to be revised or added would be greatly appreciated. 
+
+RedMew's mission statement and two immutable rules:
+
+RedMew aims to provide entertaining maps for players on our server(s). We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity. 
+
+In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/walkabout`, `/kick`, etc. before a full ban).
+
+The other case for immediate ban is clear and intentional griefing. Defining griefing can be difficult, but a general rule of thumb would be: intentionally trying to reduce the productivity of the base, especially by means of stopping belt, fluid, or electricity flow.
+
+What is expected of admins/moderators:
+
+We have no expectations or requirements of your time outside of when you are playing factorio on the redmew servers.
+
+If and when you are playing on redmew servers there is an expectation that you fill the role of a moderator/admin and respond to users' reports or your own observations of rules infractions. Our rules are pretty straightforward: no griefing, no hate speech, no personal insults, no harassment. These rules are not all-inclusive, mods/admins are allowed to use their discretion to punish actions they deem to be harmful to the RedMew community or the map/game/server. In general if you see someone breaking the rules you should use `/jail` them to prevent further harm then question them via `/w` whispers to see if there is a reasonable explanation for their actions. Some players do not pay attention to chat, so `/popup-player` can be useful in those cases. In the event someone leaves without providing sufficient reasons for their actions, punishment can and should be administered *in absentia*.
+
+There is no punishment for making an unpopular decision. If one mod/admin makes a decision that another disagrees with, we expect it to be discussed either privately or in the admin channel so we can try to present ourselves as a cohesive team.
+
+Prolonged absences:
+Life happens. If you know you're going to be away from the game for 30+ days or if you just want a break from any responsibilities we would appreciate you letting us know. We would like to keep the admin and moderator roles reserved for active admins/mods. We have a role for staff who are currently on leave called old goats. Old goats can return to their admin/moderator role simply by asking.
+
+So hopefully you have an idea of what we want in an admin, now we'll go over what you'll need to know to actually act the part on RedMew servers.
+
+Getting around the map:
+/tpplayer <name> will teleport you to a player.
+/invoke <name> will teleport a player to you.
+/tpmode when toggled on, teleports you to ghosts that you place.
+/tppos while an entity is selected will teleport you to that entity (an entity can be roughly defined as "anything gives a tooltip when you hover over it on the map").
+
+Dealing with infractions:
+Evidence gathering:
+/find <name> creates an alert you can click on to find the location of a player.
+/open <name> opens the player's character gui, allowing you to see all items they have in their: inventory, quickbar, trash slots, equipment.
+/watch <name> opens a camera to watch a player
+
+Punishing:
+/jail and /unjail both take a <name> and place that player into a permissions group which prevents any action other than chatting.
+/purge <name> removes a player's messages from the chat log (for cases of hate speech, etc.).
+/kick <name> kicks the player from the server.
+/ban <name> <reason> bans the player from the server. You need to include the reason for the ban and the link to discord to allow them to appeal. Your name and the time/date will automatically be entered into the ban log. Bans without a reason will not be upheld if a player appeals. If a player is already banned, a new /ban overwrite the previous. You do not need to /unban them to issue a new ban reason.
+If you have evidence of the infraction(s) such as screenshots, video, etc. it can be placed into #moderation-log so that, in the event of an appeal, we have something concrete to point at.
+
+A sample ban: /ban Valansch Griefing power poles. To appeal visit redmew.com/discord
+
+Fixing:
+/hax disables crafting cost, letting you craft items in your pocket for free.
+
+Utility:
+/popup <message> creates a text window on all players' screens giving them the message you write. If you want them to know who it's from, please sign the message.
+/popup-player <name> <message> as /popup, but only for the named player
+/regular  <name> makes a player a regular -- the general requirement for becoming a regular is 2 hours played + an admin verifying that they have contributed to the building of the base or clearing of biters or has made positive contributions in other ways. Promoting a player to the rank of regular is simply saying "I believe this player to be acting in good faith" or more simply "this person isn't a dick"
+/reward <target> <quantity> <reason> example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:
+```plague006 has rewarded Newcott with 20 coin for being a good guy```
+
+--Nothing below is expected of anyone, but if you're comfortable with it, don't be shy--
+
+Server info:
+As an admin there might also be a need to access the console without being in game, or to restart a server if it crashes
+
+The RedMew web interface.
+Available at http://redmew.com/admin using your discord to log in, the web interface gives a lot of control to admins and moderators to perform actions in-game while unable to access the game itself. In general it is self-explanatory but I'll give a brief overview which can be helpful for those who have never operated a server before
+
+<Server dropdown> selects which server to look at/act on. The server numbers correspond to the server chat numbers (ex. s1 = server 1)
+<Resume> Start the most recent save
+<Load> Start the checkmarked save
+<Start scenario> Start the checkmarked scenario
+<Save> Save current map.
+<Update> Update factorio version.
+<Stop> Stop the server.
+<Force stop> Force the server stop. No saving. Useful when frozen/stuck.
+<Get status> Will force the server to update its current status
+
+The console for the server is shown and beneath the text box allows you to chat to the server as well as execute commands
+
+The save functions are self-explanatory except for <Deflate Save> which will remove extraneous file from a save (files that aren't required to run the map)
+
+Lower on the page are the config options for the server including the title and description
+
+At the top
+<Servers> brings up the server control page described above
+<Bans> allows you to add or remove bans without being in-game
+<Scenario Data> Should not be touched except adding donators: Select <donators> in the <Selected Data set> field select, click on the name `a_sample_donator`. Change the name listed in <key> and in value change to the appropriate flag number (1 for rank only, 3 for rank + train perk)
+
+If you're not sure if you're doing the right thing, it is best to ask rather than experiment. :smiley:
+
+Advanced server stuff and LUA scripts to help with griefing:
+As an admin on the server you can run LUA via the console. The LUA comes after either /c or /sc
+/c will print the command for all to see while /sc will keep the command (and any errors) silent/so only you can see it.
+
+This bit of LUA will scan all players' inventory for the first item in your quickbar and give you a list of everyone who has more than the `threshold` as well as the quantity they have.
+This can be useful if, for example, all the U-235 goes missing. You can run this command and if a player has it in their inventory it will tell you that. You should edit the number beside `threshold` to match the quantity you're searching for. You can also leave
+slot 1 of your quickbar (no matter if you swap your quickbars with x, slot 1 is always the top-left slot) empty and instead search for an explicit item by changing `logistic-robot` to whateter item you're searching for.
+```lua
+/sc
+local item = "logistic-robot"
+local threshold = 200
+if (game.player.get_inventory(defines.inventory.player_quickbar)[1].valid_for_read) then 
+    item = game.player.get_inventory(defines.inventory.player_quickbar)[1].name end 
+game.player.print(item) 
+for _, p in pairs(game.players) do 
+    local count = p.get_item_count(item) 
+    if count >= threshold then 
+        game.player.print(p.name .. ":  " ..  count) 
+    end 
+end 
+```
+
+To remove a recipe from the game (if it happens to be giving issues) you can use (replacing `green-wire` with whatever the trouble item is.
+```game.player.force.recipes["green-wire"].enabled=false```
+
+To remove a technology from the game, you can use the following (this time replacing `landfill`)
+```game.forces["player"].technologies["landfill"].enabled = false```
+
+You can find all items and technologies in the wiki: https://wiki.factorio.com/
+
+If you wish to see or contribute to the scenario code the github is available at: <https://github.com/Refactorio/RedMew>
