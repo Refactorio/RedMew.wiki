@@ -115,17 +115,19 @@ You can find all items and technologies in the wiki: https://wiki.factorio.com/
 
 If you wish to see or contribute to the scenario code the github is available at: <https://github.com/Refactorio/RedMew>
 
-------
+
+***
 
 orange's post
 
------
 
+***
 
 val's post
 
 
------
+***
+
 
 Direct connecting to the servers:
 ```
@@ -140,3 +142,9 @@ Server 6: redmew.com:34206 -- dev server, not listed in the browser
 "What should a ban reason look like?"
 Thankfully, every moderator can look at the full banlist at any time. It should give an idea of what level of detail is expected for a ban to withstand scrutiny. <https://redmew.com/admin/bans>
 If a generic reason is given like "griefing" or "troll", it will likely be reversed if the player appeals.
+
+
+***
+
+To check if server's ISP is having issues:
+https://www.hetzner-status.de/en.html
