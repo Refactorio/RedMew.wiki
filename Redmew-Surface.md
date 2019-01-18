@@ -1,15 +1,17 @@
 ## Redmew Surface
 
-`redmew_surface` (hereafter RS) itself does all the work, and there are 3 resource files for the individual aspects of world generation: `map_gen_settings`, `map_settings`, and `difficulty_settings`.
+`redmew_surface` (hereafter RS) consists of two parts:
+`redmew_surface` contains all the functions and logic while `map_gen_settings`, `map_settings`, and `difficulty_settings` contain settings presets to help customize maps.
 
 ### RS for users
 
-As long as a map hasn't explicitly selected to control an aspect of world generation, a user's choices are respected. Further, a user can also disable RS entirely or the individual aspects of worldgen via config settings.
+As long as a map hasn't explicitly selected to control an aspect of world generation, a user's choices are respected. Further, a user can also disable RS entirely or the individual aspects of worldgen via the config file.
 
 ### RS for devs
 
 RS changes the surface that maps are generated on from `nauvis` to a new surface: `redmew`. It offers a way to acquire the surface name pre-init through `get_surface_name` and allows us to get the surface itself from `get_surface` after init.
 
+Example:
 ```lua
 local RS = require 'map_gen.shared.redmew_surface'
 local surface = RS.get_surface()
@@ -19,17 +21,15 @@ These methods are intended for modules that act on a surface without being able 
 
 ### RS for map makers
 
-#### Concepts
+#### Functions
 
-##### Functions
-
-The strength of RS is its ability to control world generation for maps. We no longer have to forcefully scan for and remove ores and trees or water via LUA. We can now simply disable their placement. However RS doesn't force a map to specify more than it wants/needs. If a map only wants to remove all copper ore generation while leaving all other settings to the user: it can do that.
+The strength of RS is its ability to control world generation for maps. We no longer have to do things like scan for and remove ores and trees or water via LUA. We can now simply disable their auto-placement. However RS doesn't force a map to specify more than it wants/needs. If a map only wants to remove all copper ore generation while leaving all other settings to the user: it can do that.
 
 RS splits worldgen into the 3 components that factorio itself splits them into: map_gen_settings, map_settings, and difficulty_settings.
 
 For each of the 3 components, RS has an associated public function: `set_map_gen_settings`, `set_map_settings`, and `set_difficulty_settings`
 
-RS works essentially by overwriting. The base is the user's settings and values provided through the `set` functions overwrite existing values. For example if a user selects rich resources but a map uses the `add` function to remove all copper: the map will spawn no copper but the others at rich settings.
+RS works essentially by overwriting. The base is the user's settings and values provided through the `set` functions overwrite existing values. For example if a user selects rich resources and a map is set to remove all copper ore: the map will spawn no copper but all others will be at rich settings.
 
 ##### Resources
 
@@ -88,4 +88,3 @@ local ore_gen =
 
 RS.set_map_gen_settings({MGSP.enemy_very_high, MGSP.cliff_very_high, ore_gen})
 ```
-Updated for https://github.com/Refactorio/RedMew/pull/631/commits/19cbd47b5fc0dd8e16f1029a11a76d46f6c806f8
