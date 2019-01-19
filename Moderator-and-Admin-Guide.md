@@ -6,7 +6,7 @@ As this is a wiki, feel free to make edits you feel are appropriate, or write a 
 
 ### RedMew's mission statement and two immutable rules  
 
-RedMew aims to provide entertaining maps for players on our server(s). We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
+RedMew aims to provide entertaining maps for players on our servers. We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
 
 In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/walkabout`, `/kick`, etc. before a full ban).  
 
