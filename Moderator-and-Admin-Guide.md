@@ -111,6 +111,9 @@ To remove a recipe from the game (if it happens to be giving issues) you can use
 To remove a technology from the game, you can use the following (this time replacing `landfill`)
 ```game.forces["player"].technologies["landfill"].enabled = false```
 
+To hover over something and remove it, use
+```game.player.selected.destroy()```
+
 You can find all items and technologies in the wiki: https://wiki.factorio.com/
 
 If you wish to see or contribute to the scenario code the github is available at: <https://github.com/Refactorio/RedMew>
@@ -118,7 +121,7 @@ If you wish to see or contribute to the scenario code the github is available at
 
 ***
 
-orange's post
+orange's post (it got deleted so idk what to put here -orange)
 
 
 ***
@@ -162,7 +165,6 @@ Server 6: redmew.com:34206 -- dev server, not listed in the browser
 "What should a ban reason look like?"
 Thankfully, every moderator can look at the full banlist at any time. It should give an idea of what level of detail is expected for a ban to withstand scrutiny. <https://redmew.com/admin/bans>
 If a generic reason is given like "griefing" or "troll", it will likely be reversed if the player appeals.
-
 
 ***
 
