@@ -15,5 +15,5 @@
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
-- ~~[[Crashsite|Map guide: Crashsite]]~~
+- [[Crashsite|Map guide: Crashsite]]
 - [[Tetris|Map guide: Tetris]]
