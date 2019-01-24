@@ -62,4 +62,6 @@ myTable ={
 }
 ```
 
+* When creating commands, hyphens `-` are the standard word separator for the command's name.
+
 [1]:[http://keplerproject.github.io/luadoc/manual.htm]
