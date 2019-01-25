@@ -79,12 +79,16 @@ https://www.hetzner-status.de/en.html
 
 Direct connecting to the servers:  
 ```  
-Server 1: redmew.com:34201  
-Server 2: redmew.com:34202  
-Server 3: redmew.com:34203  
-Server 4: redmew.com:34204  
-Server 5: redmew.com:34205  
-Server 6: redmew.com:34206 -- dev server, not listed in the browser  
+Server 01: redmew.com:34201  
+Server 02: redmew.com:34202  
+Server 03: redmew.com:34203  
+Server 04: redmew.com:34204  
+Server 05: redmew.com:34205  
+Server 06: redmew.com:34206  
+Server 07: redmew.com:34207  
+Server 08: redmew.com:34208  
+Server 09: redmew.com:34209 -- dev server, not listed in the browser  
+Server 10: redmew.com:34210 -- dev server, not listed in the browser  
 ```  
 
 
