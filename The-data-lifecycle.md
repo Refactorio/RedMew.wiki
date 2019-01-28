@@ -16,7 +16,7 @@ _LIFECYCLE
 8 Runtime (control.lua runtime)
 ```
 
-We have no access to 1-3 or 7
+We have no access to 1-3 and no use for 7 due to being scenario code.  
 We mark the stages we do have access to in order to determine what can/can't be run and lock out functions that would cause errors or desyncs.
 
 #### Examples
