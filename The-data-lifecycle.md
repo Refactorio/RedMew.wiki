@@ -5,7 +5,7 @@ Required reading: https://lua-api.factorio.com/latest/Data-Lifecycle.html
 With factorio data lifecycle in mind, this is how we define the lifecycle in RedMew:
 
 ```
-LIFECYCLE
+_LIFECYCLE
 1 (The settings stage)
 2 (The data stage)
 3 (Migrations)
@@ -18,3 +18,8 @@ LIFECYCLE
 
 We have no access to 1-3 or 7
 We mark the stages we do have access to in order to determine what can/can't be run and lock out functions that would cause errors or desyncs.
+
+#### Examples
+
+A runtime-only function requires `_LIFECYCLE == 8`
+A module that is available pre-runtime required `_LIFECYCLE < 8`
