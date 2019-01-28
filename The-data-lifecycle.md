@@ -21,5 +21,5 @@ We mark the stages we do have access to in order to determine what can/can't be 
 
 #### Examples
 
-A runtime-only function requires `_LIFECYCLE == 8`
+A runtime-only function requires `_LIFECYCLE == 8`  
 A module that is available pre-runtime required `_LIFECYCLE < 8`
