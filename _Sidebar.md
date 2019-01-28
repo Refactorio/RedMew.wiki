@@ -12,6 +12,7 @@
 - [[Logging, debugging, and linting]]
 - [[Dev environment]]
 - [[Factorio Map Converter]]
+- [[The data lifecycle]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
