@@ -3,6 +3,7 @@ Crash Site is a factorio scenario where you must capture outposts to keep the fa
 A current feature list is as follows:
 - Outposts have enemy turrets defending them.
 - Outposts have loot and provide a steady stream of resources.
+- Outposts can be upgraded with coins to increase their output.
 - Outpost markets with different resources and at prices.
 - Capturing outposts increases evolution.
 - Reduced damage by all player weapons, turrets, and ammo.
