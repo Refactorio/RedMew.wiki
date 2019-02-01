@@ -1,6 +1,11 @@
 ## Installing and Using the RedMew Scenario
-Some scenarios have more detailed information, please check the sidebar before continuing with the generic
-RedMew installation. To install the RedMew scenario [download the release file](https://github.com/Refactorio/RedMew/releases) for the map that you want to play (if the map you want doesn't have a distinct .zip, download RedMew.zip) and take the next step based on your Operating System.
+Some scenarios have more detailed information, please check the sidebar for a specific map guide after installing the map but before starting it.
+
+#### Step 1 - Download
+
+To install the RedMew scenario [download the release file](https://github.com/Refactorio/RedMew/releases) for the map that you want to play (if the map you want doesn't have a distinct .zip, download RedMew.zip) and take the next step based on your Operating System.
+
+#### Step 2 - Extract
 
 - **Windows**: extract the folder in the zip file into `%appdata%\Factorio\Scenarios\`
 - **MacOS**: extract the folder in the zip file into `~/Library/Application Support/factorio/Scenarios/`
@@ -14,7 +19,14 @@ scenarios directory in another way.
 
 If you downloaded RedMew.zip this next step applies to you. If you downloaded a .zip file for a specific map this next step does not apply.
 
+#### Step 3 - Select map
 Edit `map_selection.lua` to the map of your choice. You can find all our maps in the `map_gen/maps` folder.  
 You can find previews of many maps in [map_gen/data/.map_previews](../map_gen/data/.map_previews).
 
+#### Step 4 - Customize
 You can turn features on or off via `config.lua` if desired.
+
+#### Step 5 - Play
+In Factorio click "Play" then "Scenarios", then under "User Scenarios" select "RedMew" or the specific map you downloaded and click "Create".
+
+> _Note:_ Nightly releases can sometimes be non-functional. If this is the case, either download the previous night's version or inquire on discord about the latest stable release.
