@@ -1,8 +1,8 @@
-Follow the instructions in the [[User guide]] and remove the dashes beside `shape = require "map_gen.presets.tetris"` to have the scenario generate the tetris map.
+Follow the instructions in the [[User guide]] to launch the map.
 
 After the game is loaded, do the following upon startup to give bots, armor and items to place the tetris theme tune blueprint:
 
-Use command /tpmode to teleport to the island to set it up.
+Use command `/tp mode` to teleport to the island to set it up.
 
 Running this command will give you the items you need:
 ```lua
