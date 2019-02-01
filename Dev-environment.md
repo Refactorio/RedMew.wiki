@@ -1,3 +1,19 @@
+`map_selection.lua` is not included in the repository, so you'll want to create a local version of that file for yourself. In addition, `dev_config.lua` is an explicitly ignored file with the intent of allowing devs to require their `dev_config` through `map_selection`. So `map_selection` looks something like:
+
+```lua
+require 'dev_config'
+return require 'map_gen.maps.default'
+```
+
+And that in turn allows `dev_config` to change config options without changing files in the git working tree:
+```lua
+_DEBUG = true
+_CHEATS = true
+global.config = {
+    new_feature = {weird_option = true}
+}
+```
+
 Contributors to this project use a variety of IDEs for writing code.
 
 VSCode is the most used, but Intellij, and atom are also represented.
