@@ -3,7 +3,6 @@
 ### Using RedMew
 - [[User guide]]
 - [[Navigating the config]]
-- [[FAQ]]
 ### Contributing
 - [[Creating a new scenario]]
 - [[Styleguide]]
