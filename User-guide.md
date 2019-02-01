@@ -17,4 +17,4 @@ If you downloaded RedMew.zip this next step applies to you. If you downloaded a 
 Edit `map_selection.lua` to the map of your choice. You can find all our maps in the `map_gen/maps` folder.  
 You can find previews of many maps in [map_gen/data/.map_previews](../map_gen/data/.map_previews).
 
-You can turn features on or off via `config.lua` file if desired.
+You can turn features on or off via `config.lua` if desired.
