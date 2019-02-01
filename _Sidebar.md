@@ -4,7 +4,7 @@
 - [[User guide]]
 - [[Navigating the config]]
 ### Contributing
-- [[Creating a new scenario]]
+- [[Creating a new map]]
 - [[Styleguide]]
 - [[Redmew Surface]]
 - [[Best practices for performance]]
