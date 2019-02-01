@@ -23,7 +23,7 @@ make it 6.
 ## How to start Diggy for Single-player mode
 
 #### Step 1
-Follow the instructions from the [general user guide](https://github.com/Refactorio/RedMew/wiki/User-guide) until you're about to play the map.
+Follow the instructions from the [[User guide]] until you're about to play the map.
 
 #### Step 2 (optional)
 Diggy is designed to work for at least 15 players online, working together. It's advised to change the configuration
