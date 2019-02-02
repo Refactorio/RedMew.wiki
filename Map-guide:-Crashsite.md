@@ -9,3 +9,19 @@ A current feature list is as follows:
 - Reduced damage by all player weapons, turrets, and ammo.
 - Biters have more health and deal more damage.
 - Biters and spitters spawn on death of entities.
+
+
+## Changelog
+
+0.5.3
+-Outposts are now randomly named after donators.
+-Evolution counter added to show progress towards next enemy level.
+
+0.5.2
+-Outpost chests now take damage.
+
+0.5.1
+-Bug fixes
+
+0.5.0
+-Outposts are now upgradable
