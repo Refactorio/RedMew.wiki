@@ -14,14 +14,14 @@ A current feature list is as follows:
 ## Changelog
 
 0.5.3
--Outposts are now randomly named after donators.
--Evolution counter added to show progress towards next enemy level.
+* Outposts are now randomly named after donators.
+* Evolution counter added to show progress towards next enemy level.
 
 0.5.2
--Outpost chests now take damage.
+* Outpost chests now take damage.
 
 0.5.1
--Bug fixes
+* Bug fixes
 
 0.5.0
--Outposts are now upgradable
+* Outposts are now upgradable
