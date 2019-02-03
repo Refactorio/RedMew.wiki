@@ -21,7 +21,7 @@ If you downloaded RedMew.zip this next step applies to you. If you downloaded a 
 
 #### Step 3 - Select map
 Edit `map_selection.lua` to the map of your choice. You can find all our maps in the `map_gen/maps` folder.  
-You can find previews of many maps in [map_gen/data/.map_previews](../map_gen/data/.map_previews).
+You can find previews of many maps in [map_gen/data/.map_previews](https://github.com/Refactorio/RedMew/tree/develop/map_gen/data/.map_previews).
 
 #### Step 4 - Customize
 You can turn features on or off via `config.lua` if desired.
