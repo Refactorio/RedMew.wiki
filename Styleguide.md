@@ -1,11 +1,13 @@
 
 # RedMew style guide
 
-Not strictly enforced, but we appreciate if you try to remain consistent with our standards.
+Not strictly enforced, but we appreciate if you try to remain consistent with our standards. 
 
 * Include at least a brief one-line summary in a LuaDoc (a comment with 3 dashes `---`) before each public-facing function
 
 * A LuaDoc with extended summary, `@params`, and `@return` is encouraged. ([LuaDoc Manual](http://keplerproject.github.io/luadoc/manual.html))
+
+* All names (for everything: files, functions, variables, etc) are fully lower case with underscores separating words (`snake_case`). There are 2 notable exceptions: dependencies start with upper case letters for each word and have no spaces (`CamelCase`). In addition, any table or variable being `return`ed by a file can start with an upper case letter.
 
 * Tabs are 4 spaces
 
