@@ -43,6 +43,8 @@ The `/tp` command has 3 distinct uses:
 `/find <name>` creates an alert you can click on to find the location of a player.  
 `/open <name>` opens the player's character gui, allowing you to see all items they have in their: inventory, quickbar, trash slots, equipment.  
 `/watch <name>` opens a camera to watch a player.  
+`/whois <player>` prints out a variety of stats about a player  
+`/whois <player> yes` will also give you a readout of their inventory  
 
 ##### Punishing  
 
@@ -61,6 +63,7 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 ##### Fixing  
 
 `/hax` disables crafting cost, letting you craft items in your pocket for free.  
+`/revive-ghosts <radius>` will revive ghosts in a radius around you. If you don't supply a number, a radius of 10 is the default. This can be useful after a griefer bombs something or if a griefer removes a bunch of pipes from a nuclear design for example. You can place the blueprint down and use the command rather than trying to rebuild it by hand.  
 
 ##### Utility  
 
