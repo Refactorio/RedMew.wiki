@@ -9,7 +9,7 @@ Not strictly enforced, but we appreciate if you try to remain consistent with ou
 
 * Tabs are 4 spaces
 
-* Keep each line of code to a readable length. Under 140 characters when reasonable.
+* Try to keep each line of code to a readable length. Under 140 characters when reasonable.
 
 * Never leave trailing whitespace.
 
