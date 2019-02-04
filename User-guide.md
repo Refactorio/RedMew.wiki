@@ -11,11 +11,13 @@ To install the RedMew scenario [download the release file](https://github.com/Re
 - **MacOS**: extract the folder in the zip file into `~/Library/Application Support/factorio/Scenarios/`
 - **Linux**: extract the folder in the zip file into `~/.factorio/scenarios/`
 
-If you are using the RedMew scenario for a public-facing multi-player server, be sure to provide attribution back to github and keep links to the Discord, Patreon and website intact.
+> _Note1_: If you already have a folder with the same name as what you're about to install, delete the old folder first.
 
-> _Note_: these locations are based on the default configuration [defined by
+> _Note2_: these locations are based on the default configuration [defined by
 factorio](https://wiki.factorio.com/Application_directory). If your installation is not default, you have to find your
 scenarios directory in another way.
+
+If you are using the RedMew scenario for a public-facing multi-player server, be sure to provide attribution back to github and keep links to the Discord, Patreon and website intact.
 
 If you downloaded RedMew.zip this next step applies to you. If you downloaded a .zip file for a specific map this next step does not apply.
 
