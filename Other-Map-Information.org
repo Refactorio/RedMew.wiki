@@ -1,0 +1,10 @@
+Here is a chart of each map, a brief description, a difficulty rating, an image of the mapgen, and if the map is recommended to be played in singleplayer. Clicking the map name will give you a download directly from our [[https://redmew.com/saves][saves vault]].
+
+If you are a content creator and interested in using one of our maps, please ask any staff member for the Content Creator guide. 
+
+
+| Map Name | Brief Description | Difficulty Rating | Recommended for  Singleplayer? | Map Image |
+|----------|-------------------|-------------------|--------------------------------|-----------|
+|          |                   |                   |                                |           |
+|          |                   |                   |                                |           |
+|          |                   |                   |                                |           |
