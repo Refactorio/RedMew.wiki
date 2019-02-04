@@ -1,5 +1,5 @@
 ## Installing and Using the RedMew Scenario
-Some scenarios have more detailed information, please check the sidebar for a specific map guide after installing the map but before starting it.
+Some scenarios have more detailed information, please check the sidebar for a specific map guide and read that before reading this in case they have special instructions.
 
 #### Step 1 - Download
 
