@@ -10,9 +10,11 @@ _LIFECYCLE
 2 (The data stage)
 3 (Migrations)
 4 The control stage (control.lua initialization)
+-- `game` is created here
 5 On_init (control.lua init/loaded)
 6 On_load (control.lua init/loaded)
 7 (control.lua script.on_configuration_changed)
+-- players can join here
 8 Runtime (control.lua runtime)
 ```
 
