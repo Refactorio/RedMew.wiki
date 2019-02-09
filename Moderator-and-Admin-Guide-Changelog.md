@@ -1,0 +1,36 @@
+Feb 3, 2019
+
+`/revive-ghosts <radius>` will revive ghosts in a radius around you. If you don't supply a number, a radius of 10 is the default. This can be useful after a griefer bombs something or if a griefer removes a bunch of pipes from a nuclear design for example. You can place the blueprint down and use the command rather than trying to rebuild it by hand.
+
+As previously mentioned, the `/whois <player>` command is also now cannon, and using `/whois <player> yes` will also give you a readout of the player's inventory.
+
+The contents of "What's new" in the info screen can now be edited and the changes will carry across to all servers and future maps. So if you see typos or things that aren't clear: please fix. :D
+
+`/performance-scale-set <number>` (used to decrease game.speed while increasing player stats like runspeed) will now scale player mining and crafting speeds. Robot speeds are something we would like to change, but are a bit tricky and will have to come later.
+
+Feb 1, 2019
+
+`/color-redmew` is now/soon will be `/redmew-color`
+the old tp commands are now retired completely
+we now have nightly releases of the scenario at <https://github.com/Refactorio/RedMew/releases>
+
+Jan 28, 2019
+
+New command: `/whois <player>` The specific use case I had in mind was when you want to get some info from the server console about a player. It prints a bunch of info about a player.
+
+Jan 25, 2019
+
+Servers have switched around! Servers 1-6 are now live server, 7-8 are in reserve in case of.. I dunno.. and 9-10 are dev servers.
+
+Jan 21, 2019
+
+When players mine or open corpses that are not theirs, everyone will get a message about it, plus it will be logged on the server and in discord.
+
+Jan 18, 2019
+
+Not sure if it was ever mentioned here but the teleport commands were overhauled a little while back.
+`/tppos` `/tpplayer` and `/tpmode` will be phased out at the end of January. Now there is just 1 all-encompassing `/tp` command that has 3 uses:
+
+`/tp` replaces `/tppos` and will teleport you to a selected entity
+`/tp <name>` replaces `/tpplayer` and will teleport you to a player
+`/tp mode` replaces `/tpmode` and toggles tp mode. when on, you will teleport to any ghost you place
