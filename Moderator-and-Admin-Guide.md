@@ -28,6 +28,12 @@ So hopefully you have an idea of what we want in an admin, now we'll go over wha
 
 ### Tools  
 
+#### Communication
+
+`/a` Will send a chat to all other admins, and only to other admins.  
+`/popup <message>` creates a text window on all players' screens giving them the message you write. If you want them to know who it's from, please sign the message.  
+`/popup-player <name> <message>` has the same effect as `/popup`, but only for the named player.  
+
 #### Getting around the map  
 
 The `/tp` command has 3 distinct uses:  
@@ -72,6 +78,8 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 `/regular  <name>` makes a player a regular -- the general requirement for becoming a regular is 2 hours played + an admin verifying that they have contributed to the building of the base or clearing of biters or has made positive contributions in other ways. Promoting a player to the rank of regular is simply saying "I believe this player to be acting in good faith" or more simply "this person isn't a dick"  
 `/reward <target> <quantity> <reason>` example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:  
 ```plague006 has rewarded Newcott with 20 coins for being a good guy```  
+
+***
 
 #### Nothing below is expected of anyone, but if you're comfortable with it, don't be shy  
 
