@@ -41,9 +41,8 @@ this feature under `diggy_cave_collapse`. If you experience performance issues w
 feature as well as it can be quite heavy.
 
 ### Configuring Resource Spawning
-At the moment, Diggy is not yet using any of the build-in mechanics to spawn resources and you will have to manually add
-them. The resource spawning mechanism is quite complex, so don't hesitate to us how to configure it on Discord. Most
-basic configuration can be found under `scattered_resources`. To customize the resource weights, you have to configure
+At the moment, Diggy is not yet using any of the built-in mechanics to spawn resources and you will have to manually add
+them. The resource spawning mechanism is quite complex, so don't hesitate to contact us on how to configure it on Discord. Most basic configuration can be found under `scattered_resources`. To customize the resource weights, you have to configure
 those specifics in the `map_gen/maps/diggy/orepattern` directory. Resources are defined with a weight, meaning you can add
 your own resources (for example bobs or angels) with a value and the scenario will automatically calculate the proper
 spawn chances.
