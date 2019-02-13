@@ -55,6 +55,7 @@ The `/tp` command has 3 distinct uses:
 ##### Punishing  
 
 `/jail` and `/unjail` both take a `<name>` and place that player into a permissions group which prevents any action other than chatting.  
+`/probation <add|remove> <name>` adds or removes probation rank from a player. Probation restricts what players can do, such as never being allowed to use a deconstruction planner, not being allowed to use redmew `/commands`, etc.  
 `/purge <name>` removes a player's messages from the chat log (for cases of hate speech, etc.).  
 `/kick <name>` kicks the player from the server.  
 `/ban <name> <reason>` bans the player from the server. You need to include the reason for the ban and the link to discord to allow them to appeal. Your name and the time/date will automatically be entered into the ban log. Bans without a reason will not be upheld if a player appeals. If a player is already banned, a new `/ban` will overwrite the previous, this means you can modify the ban reason if you made a mistake. You do not need to `/unban` them to issue a new ban reason.  
@@ -75,7 +76,7 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 
 `/popup <message>` creates a text window on all players' screens giving them the message you write. If you want them to know who it's from, please sign the message.  
 `/popup-player <name> <message>` has the same effect as `/popup`, but only for the named player  
-`/regular  <name>` makes a player a regular -- the general requirement for becoming a regular is 2 hours played + an admin verifying that they have contributed to the building of the base or clearing of biters or has made positive contributions in other ways. Promoting a player to the rank of regular is simply saying "I believe this player to be acting in good faith" or more simply "this person isn't a dick"  
+`/regular  <add|remove> <name>` adds or removes regular rank from a player -- the general requirement for becoming a regular is 2 hours played + an admin verifying that they have contributed to the building of the base or clearing of biters or has made positive contributions in other ways. Promoting a player to the rank of regular is simply saying "I believe this player to be acting in good faith" or more simply "this person isn't a dick"  
 `/reward <target> <quantity> <reason>` example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:  
 ```plague006 has rewarded Newcott with 20 coins for being a good guy```  
 
