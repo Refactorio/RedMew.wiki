@@ -5,6 +5,7 @@
 - [[Navigating the config]]
 ### Contributing
 - [[Creating a new map]]
+- [[Using the Builders]]
 - [[Styleguide]]
 - [[Redmew Surface]]
 - [[Best practices for performance]]
