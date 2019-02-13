@@ -1,3 +1,7 @@
+Feb 13, 2019
+`/regular` is changed back to the format it (more or less) used to have: `/regulars <add|remove> <name>`  
+There is also a new `/probation` command (same form as regular) which restricts players' use of commands. In the future there will likely be more restrictions, this is just a basic implementation.
+
 Feb 3, 2019
 
 `/revive-ghosts <radius>` will revive ghosts in a radius around you. If you don't supply a number, a radius of 10 is the default. This can be useful after a griefer bombs something or if a griefer removes a bunch of pipes from a nuclear design for example. You can place the blueprint down and use the command rather than trying to rebuild it by hand.
