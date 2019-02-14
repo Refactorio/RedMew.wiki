@@ -1,3 +1,7 @@
+Feb 14, 2019
+New command: `/apocalypse`
+It is meant for end-of-map use. It creates a pre-apocalypse save before it runs because there's no `/saviour` command. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate.
+
 Feb 13, 2019
 `/regular` is changed back to the format it (more or less) used to have: `/regulars <add|remove> <name>`  
 There is also a new `/probation` command (same form as regular) which restricts players' use of commands. In the future there will likely be more restrictions, this is just a basic implementation.
