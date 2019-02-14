@@ -80,6 +80,10 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 `/reward <target> <quantity> <reason>` example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:  
 ```plague006 has rewarded Newcott with 20 coins for being a good guy```  
 
+##### Fun
+
+`/apocalypse` Meant for end-of-map use, it creates a pre-apocalypse save before it runs because there's no `/saviour` command. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate.  
+
 ***
 
 #### Nothing below is expected of anyone, but if you're comfortable with it, don't be shy  
