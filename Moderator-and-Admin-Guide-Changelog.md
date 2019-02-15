@@ -1,8 +1,18 @@
+Feb 15, 2019
+
+New command: `/destroy`
+Destroys the entity under your cursor (an entity being roughly defined as anything that gives you a tooltip on the right side of the screen)
+
+New rank: Auto Trusted
+This used to be a per-map invisible rank that let players use nukes and the decon planner after 3 hours on a map. So the two changes are that the rank is now visible, and it will carry forward to later maps. So if someone has less than 3 hours played but has the rank, it means they put time into a previous map. This changes nothing else to the ranking system, it just makes visible something that used to be hidden.
+
 Feb 14, 2019
+
 New command: `/apocalypse`
 It is meant for end-of-map use. It creates a pre-apocalypse save before it runs because there's no `/saviour` command. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate.
 
 Feb 13, 2019
+
 `/regular` is changed back to the format it (more or less) used to have: `/regulars <add|remove> <name>`  
 There is also a new `/probation` command (same form as regular) which restricts players' use of commands. In the future there will likely be more restrictions, this is just a basic implementation.
 
