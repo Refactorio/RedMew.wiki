@@ -83,7 +83,7 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 
 ##### Fun
 
-`/apocalypse` Meant for end-of-map use, it creates a pre-apocalypse save before it runs because there's no `/saviour` command. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate.  
+`/apocalypse` Meant for end-of-map use. The first time it is run, it creates a pre-apocalypse save because once you run it a second time, there's no going back. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate. So essentially, they're an unstoppable force of biters that gets stronger the more you fight them.  
 
 ***
 
