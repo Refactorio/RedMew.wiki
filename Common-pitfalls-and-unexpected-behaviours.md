@@ -14,4 +14,4 @@ RedMew uses a script to deflate saves. This script does not work correctly with 
 
 - Printing table refs
 
-Printing refs to tables has a high chance of causing desyncs. Ex. `game.print(tostring(global))` or `game.print(serpent.block(_ENV))
+Printing refs to tables has a high chance of causing desyncs. Ex. `game.print(tostring(global))` or `game.print(serpent.block(_ENV))`
