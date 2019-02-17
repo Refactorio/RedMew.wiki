@@ -14,6 +14,5 @@ We love new contributors! If you want to help this project out, check out our [[
 
 ### Getting help
 
-- If you are having technical troubles start by taking a look at the page for [[basic troubleshooting|Basic troubleshooting]]
 - If you are experiencing desyncs or errors when running our maps, please [open an issue](https://github.com/Refactorio/RedMew/issues/new/choose) and we'll follow up
-- You can contact us at any time on the [redmew discord](http://redmew.com/discord): we'd love to hear from you for any reason you need!
+- You can contact us at any time on the [redmew discord](http://redmew.com/discord): we'd love to hear from you!
