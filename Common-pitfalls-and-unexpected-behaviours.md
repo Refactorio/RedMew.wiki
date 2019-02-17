@@ -15,3 +15,7 @@ RedMew uses a script to deflate saves. This script does not work correctly with 
 - Printing table refs
 
 Printing refs to tables has a high chance of causing desyncs. Ex. `game.print(tostring(global))` or `game.print(serpent.block(_ENV))`
+
+- Setting speed
+
+Cars can have their speed set by LuaEntity.speed however trains cannot. For trains you must use LuaEntity.train.speed. This can be tricky if you're using LuaPlayer.vehicle since you don't know what type of vehicle they might be driving.
