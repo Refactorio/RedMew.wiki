@@ -4,6 +4,27 @@ The learning curve for becoming a moderator/admin can be steep (figuring out the
 
 As this is a wiki, feel free to make edits you feel are appropriate, or write a suggestion and drop it into the moderator-guide channel on discord.  
 
+### Your First Time
+
+If you are reading this section in particular, then welcome to the team! There are two main places you should get familiar with:
+
+https://redmew.com/admin/signin - log in with your discord account for access to:
+*Servers*: Access to the server console, start/stop buttons,  multiplayer options area and maps. This is where you can restart servers (stop, wait 10 seconds then restart) or load maps into new ones. 
+*Bans*: Access to the list of all banned members with a name, reason, admin and option to unban. You can also ban people from here. All bans/unbans are synced with the running servers
+*Scenario Data*: Where you can give people regular and donator rank.
+
+Now, for discord:
+#moderation-requests is our channel where people ping us about stuff. server resets, griefers needing to be dealt with, discord support, general support ("how do i join the game") and more will all show up in there. If the moderator role gets pinged and nobody else is typing, feel free to troubleshoot to the best of your abilty or ping a higher up if you can't
+
+#moderator-guide is for internal updates (and a link to the full guide, on our github)
+#moderation-log is where we throw ban evidence
+#dev-discussion is where more technical stuff goes on (that i don't understand) related to github and the scenario
+#community-admin-chat is where staff from most communities come together to discuss, plan, and trade bans like a game of go fish.
+#omni-log is where all message deletions/edits are recorded, along with all activity in #moderation-requests 
+#bot-playground is where omnissah (the guy behind omnibot, our version of mee6/dyno) and steve complain about us, and where we do bot stuff that is confusing to the public
+and #welcome-channel is where all server joins/leaves are logged.
+
+
 ### RedMew's mission statement and two immutable rules  
 
 RedMew aims to provide entertaining maps for players on our servers. We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
