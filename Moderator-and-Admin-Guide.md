@@ -21,7 +21,7 @@ Now, for discord:
 * #dev-discussion is where more technical stuff goes on (that i don't understand) related to github and the scenario
 * #community-admin-chat is where staff from most communities come together to discuss, plan, and trade bans like a game of go fish.
 * #omni-log is where all message deletions/edits are recorded, along with all activity in #moderation-requests 
-#bot-playground is where omnissah (the guy behind omnibot, our version of mee6/dyno) and steve complain about us, and where we do bot stuff that is confusing to the public
+#bot-playground is where we do bot stuff that is confusing to the public,
 and #welcome-channel is where all server joins/leaves are logged.
 
 
