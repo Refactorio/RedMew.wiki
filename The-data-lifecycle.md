@@ -19,10 +19,10 @@ _LIFECYCLE
 8 Runtime (control.lua runtime)
 ```
 
-We have no access to 1-3 and no use for 7 due to being scenario code.  
+Scenario code has no access to 1-3 and no use for 7. They are documented for the sake of completion.  
 We mark the stages we do have access to in order to determine what can/can't be run and lock out functions that would cause errors or desyncs.
 
 #### Examples
 
-A runtime-only function requires `_LIFECYCLE == 8`  
-A module that is available pre-runtime required `_LIFECYCLE < 8`
+A runtime-only function requires `_LIFECYCLE == _STAGE.runtime`  
+A module that is available pre-runtime requires `_LIFECYCLE < _STAGE.runtime`
