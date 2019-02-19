@@ -10,9 +10,10 @@ _LIFECYCLE
 2 (The data stage)
 3 (Migrations)
 4 The control stage (control.lua initialization)
--- `game` is created here
-5 On_init (control.lua init/loaded)
-6 On_load (control.lua init/loaded)
+-- LocalisedString become available after stage 4
+5 On_init (control.lua init/loaded)(`game` is available in this stage)
+6 On_load (control.lua init/loaded)(`game` is not available in this stage)
+-- `game` is available in all stages below
 7 (control.lua script.on_configuration_changed)
 -- players can join here
 8 Runtime (control.lua runtime)
