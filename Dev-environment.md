@@ -21,6 +21,10 @@ VSCode is the most used, but Intellij, and atom are also represented.
 For VSCode the following extensions are recommended: LuaCoderAssist, Factorio Lua API autocomplete.  
 Bracket Pair Colorizer and GitLens are nice additions as well.
 
+For snippets: Code snippets to make some common tasks a little quicker in Redmew. In VSCode go file -> preferences -> user snippets then type lua.json and drop this in.  
+https://gist.github.com/plague006/19338a8a50b06da0e1875806205e2e32  
+For more on snippets: https://code.visualstudio.com/docs/editor/userdefinedsnippets
+
 For settings:
 ```json
 {
