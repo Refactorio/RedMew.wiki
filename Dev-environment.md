@@ -1,18 +1,17 @@
-`map_selection.lua` is not included in the repository, so you'll want to create a local version of that file for yourself. In addition, `dev_config.lua` is an explicitly ignored file with the intent of allowing devs to require their `dev_config` through `map_selection`. So `map_selection` looks something like:
+### map_selection.lua
 
-```lua
-require 'dev_config'
-return require 'map_gen.maps.default'
-```
+`map_selection.lua` is not included in the repository, and is ignore by git. So you'll want to create a local version of that file for yourself and customize it as you see fit. You can enable any global settings in map_selection so you might use something like:
 
-And that in turn allows `dev_config` to change config options without changing files in the git working tree:
 ```lua
 _DEBUG = true
 _CHEATS = true
 global.config = {
     new_feature = {weird_option = true}
 }
+return require 'map_gen.maps.default'
 ```
+
+### IDE
 
 Contributors to this project use a variety of IDEs for writing code.
 
