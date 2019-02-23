@@ -6,51 +6,15 @@ Currently our builders module contains 83 functions assisting our map creation. 
 This guide might not be enough information, but it sure beats no information at all. If you need any assistance please visit www.redmew.com/discord we'll be happy to assist in #devtalk or #mapgen
 
 
-**TABLE OF CONTENT**
-* [Basic map generation](#basic_map_generation)
-* [Getting Started](#getting_started)
+#### TABLE OF CONTENT
+* [Basic map generation](#basic-map-generation)
+* [Getting Started](#getting-started)
 * [Functions](#functions)
   * [Notes](#notes)  
-  * **Shape creation**  
-    * [Rectangle](#buildersrectangle)
-    * [Line x](#buildersline_x)
-    * [Line y](#buildersline_y)
-    * [Square Diamond](#builderssquare_diamond)
-    * [Rectangle Diamond](#buildersrectangle_diamond)
-    * [Circle](#builderscircle)
-    * [Oval](#buildersoval)
-    * [Sine wave fill](#builderssine_fill)
-    * [Sine wave](#builderssine_wave)
-    * [Rectangular spiral](#buildersrectangular_spiral)
-    * [Circular spiral](#builderscircular_spiral)
-    * [Circular growing spiral](#builderscircular_spiral_grow)
-    * [Circular spiral with n threads](#builderscircular_spiral_n_threads)
-    * [Circular growing spiral with n threads](#builderscircular_spiral_grow_n_threads) 
-  * **Shape manipulation**  
-    * [Translate](#builderstranslate)
-    * [Scale](#buildersscale)
-    * [Rotate](#buildersrotate)
-    * [Flip along x](#buildersflip_x)
-    * [Flip along y](#buildersflip_y)
-    * [Flip both x and y](#buildersflip_xy)
-    * [Combine Any](#buildersany)
-    * [Combine All](#buildersall)
-    * [~~Combine~~](#builderscombine)
-    * [Add](#buildersadd)
-    * [Subtract](#builderssubtract)
-    * [Invert](#buildersinvert)
-    * [Throttle along x](#buildersthrottle_x)
-    * [Throttle along y](#buildersthrottle_y)
-    * [Throttle along x and y](#buildersthrottle_xy)
-    * [Throttle along world.x and world.y](#buildersthrottle_world_xy)
-    * [Choose](#builderschoose)
-    * [If else](#buildersif_else)  
-  * **Entity creation**  
-    * [Entity](#buildersentity)
-    * [Entity function](#buildersentity_func)
-    * [Resource](#buildersresource)  
-  * **Grid creation**  
-    * [Grid pattern](#buildersgrid_pattern)  
+  * [Shape creation](#shape-creation)
+  * [Shape manipulation](#shape-manipulation) 
+  * [Entity creation](#entity-creation) 
+  * [Patterns](#patterns) 
   * **Helper functions**  
     * [Manhattan value](#buildersmanhattan_value)
     * [Euclidean value](#builderseuclidean_value)
@@ -58,6 +22,9 @@ This guide might not be enough information, but it sure beats no information at 
 
 ## Basic map generation
 Basic map generation using our map_gen/shared/generate module consists of the usage of functions returning true or false for a given coordinate. Notice that factorios map generation works before the scenarios', the true or false only determines whether to keep the current map or remove it entirely, leaving void in its place.
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
 
 ***
 **Example 1.1 (20 x 20 square)**
@@ -93,10 +60,15 @@ return shape
 Useful for testing:
 ```lua
 /c local x = 256 game.forces.player.chart(game.player.surface, {lefttop = {x = -x, y = -x}, rightbottom = {x = x, y = x}})
+--and
+/c global.task_queue_speed = 10 --Threaded work
+--or
+/c game.speed = 3 --Non-threaded work
 ```
 The generate module works after the charting has been executed! Wait a while for it to apply
 
 # Getting started
+
 Go take a look at https://github.com/Refactorio/RedMew/wiki/Creating-a-new-map
 
 Getting started with the builder you need to understand how to create a new map. Take this example:
@@ -115,12 +87,37 @@ Using the builders functions will always return a function that satisfies this.
 
 In the function section you'll notice the use of the variables shape and map. They are interchangeable and affects nothing. Best pratice is to combine shapes and then add any entites to a function called `map` before returning it.
 
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
+
 # Functions
 
 ## Notes
 Every shape is a function with the format function(x, y, world), during map generation the shape function is called with the current x and y coordinate. These coordinates are from the center of a tile resulting in always ending with .5 (eg. 10.5 instead of 10) to get the correct coordinate you can use `world.x` or `world.y` (eg. `x` = 10.5 `world.x` = 10)
 
 Another usage of `world` is when manipulating a shape (eg. by translation) this changes the x and y coordinates while `world.x` and `world.y` will return the true coordinates
+
+## Shape creation
+| Function  | Description |
+| ------------- | ------------- |
+| [Rectangle](#buildersrectangle)  | Creates a rectangular shape  |
+| [Line x](#buildersline_x)  | Creates a infinite vertical line  |
+| [Line y](#buildersline_y)  | Creates a infinite horizontal line |
+| [Path](#builderspath) | Creates an infinite cross |
+| [Square Diamond](#builderssquare_diamond) | Creates a square diamond |
+| [Rectangle Diamond](#buildersrectangle_diamond) | Creates a rectangular diamond | 
+| [Circle](#builderscircle) | Creates a circle |
+| [Oval](#buildersoval) | Creates an oval |
+| [Sine wave fill](#builderssine_fill) | Creates a sine wave and fills the gaps |
+| [Sine wave](#builderssine_wave) | Creates a sine wave with a thickness |
+| [Rectangular spiral](#buildersrectangular_spiral) | Creates an infinite rectangular spiral |
+| [Circular spiral](#builderscircular_spiral) | Creates an infinite circular spiral |
+| [Circular growing spiral](#builderscircular_spiral_grow) | Creates an infinite growing circular spiral |
+| [Circular spiral with n threads](#builderscircular_spiral_n_threads) | Creates a number of threads of infinite circular spirals |
+| [Circular growing spiral with n threads](#builderscircular_spiral_grow_n_threads) | Creates a number of infinite growing circular spirals |
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
 
 ## Builders.rectangle
 Creates a rectangular shape
@@ -155,11 +152,26 @@ Creates a infinite horizontal line
 
 _Example_
 ```lua
-local square = b.line_y(10)
+local shape = b.line_y(10)
 ```
 
 
 ![image](https://user-images.githubusercontent.com/44922798/52701076-a9555180-2f79-11e9-9abf-f4a65d9cb7bd.png)
+
+## Builders.path
+Creates a infinite cross
+Equivalent to combining `line_x` and `line_y`
+
+`@param tickness int` width of the vertical line <br> `@param optional_thickness_height int --optional` width of the horizontal line <br>
+
+_Example_
+```lua
+local shape = b.path(10, 5)
+```
+
+
+![image](https://user-images.githubusercontent.com/44922798/53253636-02cc2780-36c2-11e9-92fa-af8035bdc194.png)
+
 
 ## Builders.square_diamond
 Creates a diamond where width is equal to height <br>
@@ -304,6 +316,37 @@ local shape = b.circular_spiral_grow_n_threads(5, 10, 50, 2)
 
 ## Builders.picture
 **TBC**
+
+## Shape manipulation
+
+| Function  | Description |
+| ------------- | ------------- |
+| [Translate](#builderstranslate) | Translates a shapes position |
+| [Scale](#buildersscale) | Scales a shapes |
+| [Rotate](#buildersrotate) | Rotates a shape counter clockwise |
+| [Flip along x](#buildersflip_x) | Flips a shape along the x-axis |
+| [Flip along y](#buildersflip_y) | Flips a shape along the y-axis |
+| [Flip both x and y](#buildersflip_xy) | Flips a shape along the xy-axis |
+| [Combine Any](#buildersany) | **OR** combine |
+| [Combine All](#buildersall) | **AND** combine |
+| [~~Combine~~](#builderscombine) | _Unused_ : _No Docs_ |
+| [Add](#buildersadd) | **OR** combine. _Only two shapes_ |
+| [Subtract](#builderssubtract) | Subtracts a shape from the other. |
+| [Invert](#buildersinvert) | Inverts a shape |
+| [Throttle along x](#buildersthrottle_x) | Cuts horizontal lines in a shape |
+| [Throttle along y](#buildersthrottle_y) | Cuts vertical lines in a shape |
+| [Throttle along x and y](#buildersthrottle_xy) | Applies `Builders.throttle_x` and `Builders.throttle_y` to a shape |
+| [Throttle along world.x and world.y](#buildersthrottle_world_xy) | Preferred over `Builders.throttle_xy` |
+| [Choose](#builderschoose) | Applying one of two shapes based on output of another shape |
+| [If else](#buildersif_else)   | Applying one shape based on the output of another shape |
+| [Linear grow](#builderslinear_grow)   | _No Docs_ |
+| [Grow](#buildersgrow)   |  _No Docs_ |
+| [Project](#buildersproject)   |  _No Docs_ |
+| [Project pattern](#buildersproject_pattern)   |  _No Docs_ |
+| [Project overlap](#buildersproject_overlap)   |  _No Docs_ |
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
 
 ## Builders.translate
 Translates a shapes position
@@ -667,7 +710,19 @@ The hearts map uses `Builders.grow`
 ## Builders.project_overlap
 **TBC** <br>
 
-## Builders.enitity
+## Entity creation
+| Function  | Description |
+| ------------- | ------------- |
+| [Entity](#buildersentity) | Applying a single entity |
+| [Entity_function](#buildersentity_func) | Applying entities based on a custom function |
+| [Resource](#buildersresource) | Fills a shape with a resource |
+| [Apply entity](#buildersapply_entity)   |  _No Docs_ |
+| [Apply entities](#buildersapply_entities)   |  _No Docs_ |
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
+
+## Builders.entity
 Returns a table with one entry named `name` whose value is `@param name string` if the supplied shape returns true <br>
 Use case: Used to apply trees or rocks
 
@@ -748,15 +803,149 @@ Other `amount_function`s: <br>
 
 ## Builders.apply_entities
 
+## Patterns
+| Function  | Description |
+| ------------- | ------------- |
+| [Single pattern](#builderssingle_pattern)   |  Applies a single shape infinite |
+| [Single pattern overlap](#builderssingle_pattern_overlap)   |  Applies a single shape infinite while allowing overlaps |
+| [Single x pattern](#builderssingle_x_pattern)   |  Applies a single shape infinite along the x-axis |
+| [Single y pattern](#builderssingle_y_pattern)   |  Applies a single shape infinite along the y-axis |
+| [~~Single grid pattern~~](#builderssingle_grid_pattern)   |  **Depricated** _No Docs_ |
+| [Pattern building](#pattern-building) | How to create shape patterns |
+| [Grid x pattern](#buildersgrid_x_pattern)   |  _No Docs_ |
+| [Grid y pattern](#buildersgrid_y_pattern)   |  _No Docs_ |
+| [Grid pattern](#buildersgrid_pattern)   |  _No Docs_ |
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
+
 ## Builders.single_pattern
+Applies a single shape infinite <br>
+
+`@param shape function` the function of a shape to be duplicated in a pattern (Must have format function(x, y, world) where world is optional) <br> `@param width int` width of one unit of the base shape <br> `@param height int --optional` height of one unit of the base shape. If `nil` it equals to width
+
+_Example_
+Using a square
+```lua
+local shape = b.rectangle(10, 10)
+local map = b.single_pattern(shape, 15, 15)
+```
+
+Since the shape's dimentions are 10 by 10 and the base pattern is 15 by 15 we end up with some void.
+
+![image](https://user-images.githubusercontent.com/44922798/53287494-31f39f00-377d-11e9-9208-a79d0401f444.png)
 
 ## Builders.single_pattern_overlap
+Applies a single shape infinite while allowing overlaps <br>
+
+`@param shape function` the function of a shape to be duplicated in a pattern (Must have format function(x, y, world) where world is optional) <br> `@param width int` width of one unit of the base shape <br> `@param height int` height of one unit of the base shape <br> `@see Builders.single_pattern` for comparison
+
+_Example_ (Better example wanted!)
+Using an L-shape
+```lua
+local pre_shape = b.translate(b.rectangle(16, 8), 4, 0)
+local shape = b.add(pre_shape, b.rotate(pre_shape, math.pi/2))
+
+local map = b.single_pattern_overlap(shape, 25, 12)
+```
+
+With overlap
+![image](https://user-images.githubusercontent.com/44922798/53287992-7f730a80-3783-11e9-8906-9b13278e4eca.png)
+
+Without overlap
+![image](https://user-images.githubusercontent.com/44922798/53287994-8dc12680-3783-11e9-9a27-22e962027219.png)
+
 
 ## Builders.single_x_pattern
+Applies a single shape infinite along the x-axis <br>
+
+`@param shape function` the function of a shape to be duplicated in a pattern (Must have format function(x, y, world) where world is optional) <br> `@param width int` width of one unit of the base shape <br> `@see Builders.single_pattern` for comparison
+
+_Example_
+Using a square
+```lua
+local shape = b.rectangle(10, 10)
+local map = b.single_x_pattern(shape, 11)
+```
+
+Since the shape's dimentions are 10 by 10 and the base pattern is 11 by 11 we end up with some void.
+
+![image](https://user-images.githubusercontent.com/44922798/53288040-2f487800-3784-11e9-8dfb-b522bb711251.png)
+
 
 ## Builders.single_y_pattern
+Applies a single shape infinite along the y-axis <br>
+
+`@param shape function` the function of a shape to be duplicated in a pattern (Must have format function(x, y, world) where world is optional) <br> `@param height int` height of one unit of the base shape <br> `@see Builders.single_pattern` for comparison
+
+_Example_
+Using a square
+```lua
+local shape = b.rectangle(10, 10)
+local map = b.single_y_pattern(shape, 11)
+```
+
+Since the shape's dimentions are 10 by 10 and the base pattern is 11 by 11 we end up with some void.
+
+![image](https://user-images.githubusercontent.com/44922798/53288074-a3831b80-3784-11e9-8094-a5faee7b4252.png)
 
 ## Builders.single_grid_pattern
+**Depricated** <br>
+Do not use, will be removed <br>
+Equivalent to `Builders.single_pattern` except:
+
+**Must specify both width and height parameters**
+
+## Pattern building
+The grid functions requires a new type of input a pattern. This pattern is a table containing the shapes in a grid like structure.
+
+_Example_
+Single row with three colomns
+```lua
+local pattern = {
+    {shape1, shape2, shape3}
+}
+```
+| | 1 | 2 | 3 |
+| ------------- | ------------- | ------------- | ------------- |
+|**1**| shape1 | shape2 | shape3 |
+
+_Example_
+Two row with two colomns
+```lua
+local pattern = {
+    {shape1, shape2},
+    {shape2, shape1}
+}
+```
+| | 1 | 2 |
+| ------------- | ------------- | ------------- |
+|**1**| shape1 | shape2 |
+|**2**| shape2 | shape1 |
+
+You can build the patterns just as you'd like, each row is a new table inside the pattern table, and each column is a new value inside the nested table. For structual purposes it's advised to have a consistent amount of rows and colomns, like all of these examples.
+
+_Example_
+Five row with four colomns
+```lua
+local pattern = {
+    {shape1, shape2, shape1, shape2},
+    {shape2, shape1, shape2, shape1},
+    {shape1, shape2, shape1, shape2},
+    {shape2, shape1, shape2, shape1},
+    {shape1, shape2, shape1, shape2}
+}
+```
+| | 1 | 2 | 3 | 4 |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|**1**| shape1 | shape2 | shape1 | shape2 |
+|**2**| shape2 | shape1 | shape2 | shape1 |
+|**3**| shape1 | shape2 | shape1 | shape2 |
+|**4**| shape2 | shape1 | shape2 | shape1 |
+|**5**| shape1 | shape2 | shape1 | shape2 |
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
 
 ## Builders.grid_x_pattern
 
@@ -870,3 +1059,6 @@ Formula: `base_value + multiplier * (x^2 + y^2)^(exponent/2)`
 `@param base number` the base value or minimum value returned <br> `@param mult number` a number signifying the multiplication of the exponential value <br> `@param pow number` <br>
 
 ## Builders.prepare_weighted_array
+
+<a href="#table-of-content"><img src="https://user-images.githubusercontent.com/44922798/53288774-011b6600-378d-11e9-86d1-277d7b213d14.png" height="16" ></a>
+[**Go to top**](#table-of-content) <br>
