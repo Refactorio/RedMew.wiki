@@ -1,3 +1,10 @@
+Feb 25, 2019
+
+Command moved: `/sc` => `/dc`
+The devs will overwrite our command /sc so we have to choose a different alias for our implementation of it. dc (for discrete command)
+Please only use /dc after 0.17 lands. 
+
+
 Feb 15, 2019
 
 New command: `/destroy`
