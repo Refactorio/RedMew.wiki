@@ -4,6 +4,10 @@ Command moved: `/sc` => `/dc`
 The devs will overwrite our command /sc so we have to choose a different alias for our implementation of it. dc (for discrete command)
 Please only use /dc after 0.17 lands. 
 
+Feb 20, 2019
+
+Regular and probation have changed to `/regular <name>`, `/regular-remove <name>` and `/probation<name>`, `/probation-remove <name>`. 
+
 
 Feb 15, 2019
 
