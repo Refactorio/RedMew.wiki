@@ -6,7 +6,7 @@ Use command `/tp mode` to teleport to the island to set it up.
 
 Running this command will give you the items you need:
 ```lua
-/silent-command
+/dc
   local player = game.player
   player.insert{name="power-armor-mk2", count = 1}
   local p_armor = player.get_inventory(5)[1].grid
