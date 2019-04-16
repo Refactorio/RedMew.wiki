@@ -1,8 +1,18 @@
+April 04, 2019
+
+New feature: biter_attacks  
+The feature has multiple components:  
+Automated attacks based on time: attack_frequency determines the frequency and the attack sizes are scaled by attack_difficulty (both in config.lua)(on by default)  
+Automated attacks based Rocket launches: the first rocket launch will trigger every biter on the generated map (on by default). Subsequent launches generate attacks 1000 biters strong. (off by default)  
+New command: /biter-attack  
+Admin-only manual use of the biter_attacks module, takes a player and quantity of biters to send.  
+
+
 Feb 25, 2019
 
 Command moved: `/sc` => `/dc`
-The devs will overwrite our command /sc so we have to choose a different alias for our implementation of it. dc (for discrete command)
-Please only use /dc after 0.17 lands. 
+The devs will overwrite our command /sc so we have to choose a different alias for our implementation of it. dc (for discrete command)  
+After 0.17 lands, please only use /dc. 
 
 Feb 20, 2019
 
