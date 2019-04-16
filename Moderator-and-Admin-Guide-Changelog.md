@@ -5,7 +5,14 @@ The feature has multiple components:
 Automated attacks based on time: attack_frequency determines the frequency and the attack sizes are scaled by attack_difficulty (both in config.lua)(on by default)  
 Automated attacks based Rocket launches: the first rocket launch will trigger every biter on the generated map (on by default). Subsequent launches generate attacks 1000 biters strong. (off by default)  
 New command: /biter-attack  
-Admin-only manual use of the biter_attacks module, takes a player and quantity of biters to send.  
+Admin-only manual use of the biter_attacks module, takes a player and quantity of biters to send. 
+
+New feature: quickbar saving  
+Allows the saving, loading, and deleting of a quickbar setup server-side.  
+No more having to set up your bars every map. When first joining a map, your saved preset will be loaded automatically.  
+`/quick-bar-save` - saves your current quick bars to the server.  
+`/quick-bar-load` - loads your current quick bars from the server.  
+`/quick-bar-delete` - deletes your saved quick bar set from the server.   
 
 March 6, 2019
 
