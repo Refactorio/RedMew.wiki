@@ -29,7 +29,7 @@ Now, for discord:
 
 RedMew aims to provide entertaining maps for players on our servers. We want to foster an inclusive atmosphere where nobody feels harassed or persecuted. Within those boundaries, players should feel able to be as silly as they want to be. While we don't have a policy of being family-friendly, we discourage people going over the top in their vulgarity.  
 
-In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/walkabout`, `/kick`, etc. before a full ban).  
+In line with an inclusive atmosphere: hate speech is **absolutely forbidden** and grounds for an immediate ban. Personal attacks, personal insults, and the like are cause for warnings and escalated actions if the behaviour continues (escalated actions being `/kick`, etc. before a full ban).  
 
 The other case for immediate ban is clear and intentional griefing. Defining griefing can be difficult, but a general rule of thumb would be: intentionally trying to reduce the productivity of the base, especially by means of stopping belt, fluid, or electricity flow.  
 
@@ -107,6 +107,8 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 ##### Fun
 
 `/apocalypse` Meant for end-of-map use. The first time it is run, it creates a pre-apocalypse save because once you run it a second time, there's no going back. It spawns 4 biters at the player spawn point, the 4 biters of the apocalypse. Those 4 biters are eternal and will revive on death. They also grant that ability to all other biters on the map. Worse, the horsemen and all other biters also have a 1% chance to duplicate. So essentially, they're an unstoppable force of biters that gets stronger the more you fight them.  
+
+`/biter-attack` Sends a biter attack against the targeted player.
 
 ***
 
