@@ -7,6 +7,9 @@ Automated attacks based Rocket launches: the first rocket launch will trigger ev
 New command: /biter-attack  
 Admin-only manual use of the biter_attacks module, takes a player and quantity of biters to send.  
 
+March 6, 2019
+
+`meltdown` and `is-meltdown` are now `meltdown-get` and `meltdown-set`. `get` gives you the status and `set` takes either `on` or `off`. Example: `meltdown-set on`
 
 Feb 25, 2019
 
