@@ -110,6 +110,9 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 
 `/biter-attack` Sends a biter attack against the targeted player.
 
+`meltdown-get` and `meltdown-set`: the meltdown module has nuclear reactors explode if the temperature gets too high.  
+`meltdown-get` gives you the status and `meltdown-set` takes either `on` or `off`. Example: `meltdown-set on`
+
 ***
 
 #### Nothing below is expected of anyone, but if you're comfortable with it, don't be shy  
