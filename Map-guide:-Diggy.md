@@ -29,7 +29,7 @@ Follow the instructions from the [[User guide]] until you're about to play the m
 Diggy is designed to work for at least 15 players online, working together. It's advised to change the configuration
 to adjust the difficulty for your needs. You can find the config in `map_gen/maps/diggy/Config.lua`. Most options should be well-explained. For Single-player it's recommend to enable cheats with modified values. You can change the starting items and some pre-defined cheat values (if cheats are enabled) under the `setup_player` config item.
 
-> _Note_: There are TWO config.lua files that must be edited. One is outside of any folder, found in the same location as `map_selection.lua` which you should edit, as in Step 1. The second config file is located in `map_gen/maps/diggy/Config.lua` (https://i.imgur.com/dfzq7HO.gifv). That second file is where you can edit the cheats (for SP), along with diggy-specific config such as cave collapse and resource spawning. 
+> _Note_: There are TWO config.lua files that must be edited. One is outside of any folder, found in the same location as `map_selection.lua` which you should edit, as in Step 1. The second config file is located in `map_gen/maps/diggy/Config.lua` (https://i.imgur.com/dfzq7HO.gifv). That second file is where you can edit the cheats (for SP), along with diggy-specific config such as what is shown below in step 3. 
 
 ## Configuring Diggy
 
