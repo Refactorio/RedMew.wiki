@@ -39,4 +39,6 @@ Depending upon which area you'd like to contribute within, you should take a loo
 
 [Translating](https://github.com/Refactorio/RedMew/wiki/Translating-locales) - Look here for information about how to translate the RedMew framework into another language
 
+[Learning LUA](https://www.lua.org/pil/contents.html) - Look here to learn how to program in LUA
+
 You can find more resources in the sidebar or on redmew.com/discord inside #devtalk and #mapgen. You'll find us available to answer any of your questions there.
