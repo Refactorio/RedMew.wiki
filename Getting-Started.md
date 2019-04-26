@@ -37,4 +37,6 @@ Depending upon which area you'd like to contribute within, you should take a loo
 
 [Using the Builders](https://github.com/Refactorio/RedMew/wiki/Using-the-Builders) - Look here for information about how to leverage the power of our builders module to assist in map generation.
 
+[Translating](https://github.com/Refactorio/RedMew/wiki/Translating-locales) - Look here for information about how to translate the RedMew framework into another language
+
 You can find more resources in the sidebar or on redmew.com/discord inside #devtalk and #mapgen. You'll find us available to answer any of your questions there.
