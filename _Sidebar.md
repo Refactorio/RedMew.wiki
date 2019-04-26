@@ -15,6 +15,7 @@
 - [[Logging, debugging, and linting]]
 - [[Dev environment]]
 - [[Factorio Map Converter]]
+- [[Translating locales]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
