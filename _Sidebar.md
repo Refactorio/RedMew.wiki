@@ -4,6 +4,7 @@
 - [[User guide]]
 - [[Navigating the config]]
 ### Contributing
+- [[Getting Started]]
 - [[Creating a new map]]
 - [[Using the Builders]]
 - [[The data lifecycle]]
