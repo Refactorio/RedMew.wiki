@@ -22,3 +22,4 @@
 - [[Crashsite|Map guide: Crashsite]]
 - [[Tetris|Map guide: Tetris]]
 - [[Quadrants|Map guide: Quadrants]]
+- [[Other Maps|Map guide: Everything Else]]
