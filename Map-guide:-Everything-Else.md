@@ -1,4 +1,9 @@
-# **What maps does redmew offer?**
+# This wiki entry is under construction.
+
+***
+
+
+## **What maps does redmew offer?**
 
 Most maps can be sorted into one of four categories:
 
