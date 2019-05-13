@@ -6,7 +6,8 @@ RedMew is a factorio community hosting servers with unique maps. We use scenario
 
 ### Using RedMew's maps
 
-There are several ways to download and use our maps, these are laid out in the [[user guide]]
+There are several ways to download and use our maps, these are laid out in the [[user guide]].
+For information on particular maps, we have dedicated guides for [[Crash Site|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Crashsite]], [[Diggy|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Diggy]], [[Tetris|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Tetris]], and [[Quadrants|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Quadrants]]. 
 
 ### Contributing
 
