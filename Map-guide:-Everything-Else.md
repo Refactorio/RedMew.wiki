@@ -22,4 +22,16 @@ Most maps can be sorted into one of four categories:
 
 ## 1000x
 
+## Antfarm
+
+## Bacon Islands
+
+## Beach
+
+## Borg Planet
+
+## Broken Web
+
+## Connected Dots
+
  
