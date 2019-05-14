@@ -8,7 +8,8 @@ RedMew is a factorio community hosting servers with unique maps. We use scenario
 
 There are several ways to download and use our maps, these are laid out in the [[user guide]]. 
 
-TL;DR - Download the scenario, unzip it so your file structure is `\Factorio\Scenarios\Redmew\(scenario files)`, open and edit `map.selection.lua.sample` to choose your map, save as `map.selection.lua` and load the scenario. 
+TL;DR - Download the scenario, unzip it so your file structure is 
+`\Factorio\Scenarios\Redmew\(scenario files)`, open and edit `map.selection.lua.sample` to choose your map, save as `map.selection.lua` and load the scenario. 
 
 > For information on particular maps, we have dedicated guides for [[Crash Site|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Crashsite]], [[Diggy|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Diggy]], [[Tetris|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Tetris]], and [[Quadrants|https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Quadrants]]. 
 
