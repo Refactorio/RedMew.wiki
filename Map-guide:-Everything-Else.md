@@ -25,7 +25,20 @@ Most maps can be sorted into one of four categories:
 # Map Descriptions and Downloads
 ### Throw information here about where to download, how everything is inside the scenario, etc.
 
-## 1000x
+## 1000x [Map Preview Missing]
+Resources are not an issue as you march your way through the tech tree, but all science costs are multiplied by 1000.
+
+* There are infinite ores in every direction.
+* You have done basic research into how to build a factory. (Automation, Logistics, Military, Turrets)
+* The market does not offer what it normally does.
+* The biters are plentiful, but seem slow to evolve.
+* The sun's position seems unchanging.
+* Increased mining speed is enabled, but decreases as the game goes on.
+
+_Difficulty Rating:_ **10/10**
+_Map Category:_ **Challenge Maps**
+_Singleplayer Compensations?_ **No**
+_Multiplayer Save Downloads available:_ [Start Save Link] [Final Save Link]
 
 ## Antfarm
 
