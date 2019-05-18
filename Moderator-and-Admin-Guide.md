@@ -79,7 +79,9 @@ The `/tp` command has 3 distinct uses:
 `/probation <add|remove> <name>` adds or removes probation rank from a player. Probation restricts what players can do, such as never being allowed to use a deconstruction planner, not being allowed to use redmew `/commands`, etc.  
 `/purge <name>` removes a player's messages from the chat log (for cases of hate speech, etc.).  
 `/kick <name>` kicks the player from the server.  
-`/ban <name> <reason>` bans the player from the server. You need to include the reason for the ban and the link to discord to allow them to appeal. Your name and the time/date will automatically be entered into the ban log. Bans without a reason will not be upheld if a player appeals. If a player is already banned, a new `/ban` will overwrite the previous, this means you can modify the ban reason if you made a mistake. You do not need to `/unban` them to issue a new ban reason.  
+`/ban <name> <reason>` bans the player from the server. 
+>You need to include the reason for the ban and the link to discord to allow them to appeal. 
+Your name and the time/date will automatically be entered into the ban log. Bans without a reason will not be upheld if a player appeals. If a player is already banned, a new `/ban` will overwrite the previous, this means you can modify the ban reason if you made a mistake. You do not need to `/unban` them to issue a new ban reason.  
 If you have evidence of the infraction(s) such as screenshots, video, etc. it can be placed into the #moderation-log channel on discord so that, in the event of an appeal, we have something concrete to point at.  
 
 A sample ban: `/ban Valansch Griefing power poles. To appeal visit redmew.com/discord`  
@@ -100,6 +102,7 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 `/regular <name>` adds regular rank from a player  
 `/regular-remove <name>` regular rank from a player  
 > the general requirement for becoming a regular is 2 hours played + an admin verifying that they have contributed to the building of the base or clearing of biters or has made positive contributions in other ways. Promoting a player to the rank of regular is simply saying "I believe this player to be acting in good faith" or more simply "this person isn't a dick". Promoting is not necessary for each player passing the requirements above, since players are given an "auto-trusted" rank after some time.
+
 >  If you are changing ranks on the web panel, give the player a corresponding number: `probation = -10, guest = 0, auto_trusted = 10, regular = 20, admin = 30,`. 
 
 `/reward <target> <quantity> <reason>` example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:  
