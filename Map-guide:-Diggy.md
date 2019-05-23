@@ -53,3 +53,11 @@ spawn chances.
 Items can be configured by adding the desired item under the `experience` configuration. You only have to define a level
 at which it unlocks and a price. For a list of items, you can look up each possible item on the
 [Factorio raw data page](https://wiki.factorio.com/Data.raw#item).
+
+## FAQ
+
+* I loaded diggy but there is only a small room with a couple tiles and no rocks. 
+> This usually means the save was downgraded. Make sure you are in the latest *experimental* version, or at least a recent one (higher than 0.17.40)
+
+* I enabled cheats, now there is infinite crafting. How do I disable this?
+> `/hax`
