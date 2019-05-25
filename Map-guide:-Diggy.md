@@ -61,3 +61,5 @@ at which it unlocks and a price. For a list of items, you can look up each possi
 
 * I enabled cheats, now there is infinite crafting. How do I disable this?
 > `/hax`
+* When I load the map, it doesn't look like diggy at all (like a vanilla world).
+> Make sure you placed the download in the right spot. If you downloaded it from redmew.com/saves, it is a save file and should be left zipped in your saves folder. If you downloaded it from here (github.com), it is a scenario and should be left in an *unzipped folder* in your factorio scenarios directory (at `\Appdata\Roaming\Factorio\scenarios\`). Don't have a scenarios folder? Create one, and make sure the folder name is `scenarios`, all lowercase. 
