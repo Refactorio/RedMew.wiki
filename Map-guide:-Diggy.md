@@ -22,6 +22,9 @@ make it 6.
 
 ## How to start Diggy for Single-player mode
 
+#### Step 0
+Please make sure you are in the factorio *experimental* branch, i.e. 0.17.X. Loading our 0.17 scenario in 0.16.51 will lead you to a 2x2 black box. If you are unable to update your factorio version to 0.17, we have an 0.16 version of the scenario in our releases, however any issues you encounter in the 0.16 version have limited or no support. 
+
 #### Step 1
 Follow the instructions from the [[User guide]] until you're about to play the map.
 
