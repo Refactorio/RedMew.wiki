@@ -18,7 +18,7 @@ Most maps can be sorted into one of four categories:
 
 ### Alternatively, you can take a look at this alignment chart to find something suiting you or your fellow players. 
 
-[https://i.imgur.com/ZzaSvKt.png](Note: This chart is still a WIP)
+![](https://i.imgur.com/ZzaSvKt.png)
 
 ***
 
