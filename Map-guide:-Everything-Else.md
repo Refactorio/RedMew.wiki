@@ -129,6 +129,19 @@ _Multiplayer Save Downloads available:_ [0.16.51 Start](https://redmew.com/saves
 
 ## Maori
 
+## Map Name [Map Preview Missing]
+
+Short map description goes here, the same one that is ingame. 
+> This is where you put "note: _____" if needed, typically a reminder or piece of information not conveyed in the description, preview or extra information. 
+
+* Bullet points for the extra map info, typically describing the map features in a blunt fashion (compared to the description, which has more room for humor/lore.
+
+_Difficulty Rating:_ **?/10**
+_Map Category:_ **?**
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ [Version, Start Save] [Version, Final Save]
+
 ## Maze
 
 ## Meteor Strike
