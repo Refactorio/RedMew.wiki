@@ -25,7 +25,7 @@ Most maps can be sorted into one of four categories:
 # Map Descriptions and Downloads
 ### Throw information here about where to download, how everything is inside the scenario, etc.
 
-## 1000x [Map Preview Missing]
+## 1000x [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/1000x.PNG)
 Resources are not an issue as you march your way through the tech tree, but all science costs are multiplied by 1000.
 
 * There are infinite ores in every direction.
@@ -57,7 +57,26 @@ _Multiplayer Save Downloads available:_
 
 ## Borg Planet
 
-## Broken Web
+## Broken Web [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/broken_web_4096by4096.PNG)
+
+This map is spanning the void like a Broken Web! In order to launch a rocket into space, you must collaborate like ants to build a breathtaking ant cave.
+
+* Confined space map with predictable terrain generation
+* A good way to challenge yourself with building in tight spaces.
+
+_Difficulty Rating:_ **3/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.37 Start](https://redmew.com/saves?directory=public/start&file=V17__broken-web_2019-05-09.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=broken_web_start.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=broken_web_final.zip)
 
 ## Christmas Tree of Terror
 
