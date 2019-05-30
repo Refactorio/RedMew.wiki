@@ -3,6 +3,9 @@ All scenarios are installed the same, but some have special instructions before 
 
 Check the sidebar for a specific map guides.
 
+#### Step 0
+Please make sure you are in the factorio **experimental** branch, i.e. 0.17.X. Loading our 0.17 scenario in 0.16.51 will cause issues due to changes in the codebase since 0.16. If you are unable to update your factorio version to 0.17, we have an 0.16 version of the scenario in our releases, however any issues you encounter in the 0.16 version have limited or no support. 
+
 #### Step 1 - Download
 
 To install the RedMew scenario [download the release file](https://github.com/Refactorio/RedMew/releases) for the map that you want to play (if the map you want doesn't have a distinct .zip, download RedMew.zip) and take the next step based on your Operating System.
