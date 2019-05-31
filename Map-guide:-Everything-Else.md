@@ -55,7 +55,6 @@ _Multiplayer Save Downloads available:_
 
 ## Beach
 
-## Borg Planet
 
 ## Broken Web [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/broken_web_4096by4096.PNG)
 
@@ -253,3 +252,6 @@ _Multiplayer Save Downloads available:_
 
 ## X Shape
 
+## Deprecated Maps
+
+### Borg Planet
