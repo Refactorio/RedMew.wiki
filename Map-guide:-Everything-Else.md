@@ -77,7 +77,27 @@ _Multiplayer Save Downloads available:_
 \
 [0.16.51 Final](https://redmew.com/saves?directory=public/final&file=broken_web_final.zip)
 
-## Christmas Tree of Terror
+## Christmas Tree of Terror [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/christmas_tree_of_terror.PNG)
+
+Triangle of death's Christmas cousin! The further you go down the tree, the better your presents get. Have you been a good factory worker this year?
+
+* Christmas tree shaped death world with plenty of loot to fight for.
+* Can you reach the presents at the base of the tree?
+* Infinitely-expanding world (in 3 directions)
+
+_Difficulty Rating:_ **7/10**
+\
+_Map Category:_ **Combat Heavy**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.43 Start](https://redmew.com/saves?directory=public/start&file=E.1743_christmas-tree-of-terror_2019-05-28.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=E.1743_christmas-tree-of-terror_2019-05-28.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=christmas_tree_of_terror_final-2018-12-23.zip)
 
 ## Connected Dots
 
