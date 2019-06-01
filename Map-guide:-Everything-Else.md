@@ -55,7 +55,6 @@ _Multiplayer Save Downloads available:_
 
 ## Beach
 
-
 ## Broken Web [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/broken_web_4096by4096.PNG)
 
 This map is spanning the void like a Broken Web! In order to launch a rocket into space, you must collaborate like ants to build a breathtaking ant cave.
@@ -101,7 +100,26 @@ _Multiplayer Save Downloads available:_
 
 ## Connected Dots
 
-## Contra Spiral
+## Contra Spiral [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/contra_spiral2048by2048.PNG)
+
+Like a star flying into a net, this map might catch you by surprise! Shape your base around the spaghetti, but do not let it spiral out of control.
+
+> Note: Should the starting area not contain all 4 ores and water, restart the map. It is advised to check at runtime with a map charting command.
+
+* Whacky, unpredicable mix of terrain and void.
+* A good way to challenge yourself with building in confined spaces.
+
+_Difficulty Rating:_ **2/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.38 Start](https://redmew.com/saves?directory=public/start&file=E.1738_contra-spiral_2019-05-13.zip)
+\
+[0.17.38 Final](https://redmew.com/saves?directory=public/final&file=contra-spiral_final_2019-05-14.zip)
 
 ## Cookies
 
