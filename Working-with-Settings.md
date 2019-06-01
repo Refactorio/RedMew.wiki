@@ -1,5 +1,3 @@
-## Custom Settings
-
 ### Setting up a new setting
 Redmew supports setting and saving settings. For self-hosted solutions without server, this is stored per game. When playing on a Redmew hosted game it will be synced to the server and thus to other Redmew games running.
 
