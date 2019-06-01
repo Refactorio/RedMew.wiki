@@ -129,6 +129,8 @@ _Multiplayer Save Downloads available:_
 
 ## Crash Site
 
+**For Crash Site documentation, please see the dedicated page at https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Crashsite**
+
 ## Creation of Adam (and Creation of Adam 2)
 
 ## Crosses (and Crosses 3)
@@ -140,6 +142,8 @@ _Multiplayer Save Downloads available:_
 ## Dickbutt
 
 ## Diggy
+
+**For Diggy documentation, please see the dedicated page at https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Diggy**
 
 ## Dimensions
 
