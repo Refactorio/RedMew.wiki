@@ -135,7 +135,27 @@ _Multiplayer Save Downloads available:_
 
 ## Creation of Adam (and Creation of Adam 2)
 
-## Crosses (and Crosses 3)
+## Crosses (and Crosses 3) 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/crosses3.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/crosses3_2048by2048.PNG" align="right" height="250" width="250" ></a>
+
+Starting on the crossroads, you must choose wise to find a to escape. Do not get lost in this infinite maze of crosses. And careful not to hurt your neck, since this time, the maze is slightly on an angle.
+\
+Crosses (without the 3) is similar, with the only difference being a lack of rotation. 
+> Note: Should the starting area not contain all 4 ores and water, restart the map. It is advised to check at runtime with a map charting command.
+
+* Confined, but predicatable space provides a moderate challenge.
+
+_Difficulty Rating:_ **2/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.38 Start](https://redmew.com/saves?directory=public/start&file=E.1738_crosses-3_2019-05-17.zip)
+\
+[Final Save Link]
 
 ## Danger Ores
 
