@@ -17,6 +17,7 @@
 - [[Factorio Map Converter]]
 - [[Translating locales]]
 - [[Working with Settings]]
+- [[Adding Custom Scores]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
