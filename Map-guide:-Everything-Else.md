@@ -26,7 +26,7 @@ Most maps can be sorted into one of four categories:
 ### Throw information here about where to download, how everything is inside the scenario, etc.
 
 ## 1000x 
-<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/1000x.PNG"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/1000x.PNG" align="right" height="216" width="384" ></a>
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/1000x.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/1000x.PNG" align="right" height="216" width="384" ></a>
 
 Resources are not an issue as you march your way through the tech tree, but all science costs are multiplied by 1000.
 
@@ -57,7 +57,8 @@ _Multiplayer Save Downloads available:_
 
 ## Beach
 
-## Broken Web [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/broken_web_4096by4096.PNG)
+## Broken Web 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/broken_web.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/broken_web_4096by4096.PNG" align="right" height="250" width="250" ></a>
 
 This map is spanning the void like a Broken Web! In order to launch a rocket into space, you must collaborate like ants to build a breathtaking ant cave.
 
