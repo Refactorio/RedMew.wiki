@@ -16,6 +16,7 @@
 - [[Dev environment]]
 - [[Factorio Map Converter]]
 - [[Translating locales]]
+- [[Customizing Scenario Features]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
