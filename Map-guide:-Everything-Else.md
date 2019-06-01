@@ -25,7 +25,9 @@ Most maps can be sorted into one of four categories:
 # Map Descriptions and Downloads
 ### Throw information here about where to download, how everything is inside the scenario, etc.
 
-## 1000x [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/1000x.PNG)
+## 1000x 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/1000x.PNG"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/1000x.PNG" align="center" height="216" width="384" ></a>
+
 Resources are not an issue as you march your way through the tech tree, but all science costs are multiplied by 1000.
 
 * There are infinite ores in every direction.
