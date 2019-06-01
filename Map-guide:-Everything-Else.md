@@ -104,7 +104,9 @@ _Multiplayer Save Downloads available:_
 
 ## Connected Dots
 
-## Contra Spiral [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/contra_spiral2048by2048.PNG)
+## Contra Spiral 
+
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/contra_spiral.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/contra_spiral2048by2048.PNG" align="right" height="250" width="250" ></a>
 
 Like a star flying into a net, this map might catch you by surprise! Shape your base around the spaghetti, but do not let it spiral out of control.
 
