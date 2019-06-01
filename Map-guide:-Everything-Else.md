@@ -79,7 +79,8 @@ _Multiplayer Save Downloads available:_
 \
 [0.16.51 Final](https://redmew.com/saves?directory=public/final&file=broken_web_final.zip)
 
-## Christmas Tree of Terror [Map Preview](https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/christmas_tree_of_terror.PNG)
+## Christmas Tree of Terror 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/christmas_tree_of_terror.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/christmas_tree_of_terror.PNG" align="right" height="300" width="250" ></a>
 
 Triangle of death's Christmas cousin! The further you go down the tree, the better your presents get. Have you been a good factory worker this year?
 
