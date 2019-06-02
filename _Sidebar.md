@@ -3,7 +3,15 @@
 ### Using RedMew
 - [[User guide]]
 - [[Navigating the config]]
-### Contributing
+
+### Map Guides
+- [[Diggy|Map guide: Diggy]]
+- [[Crashsite|Map guide: Crashsite]]
+- [[Tetris|Map guide: Tetris]]
+- [[Quadrants|Map guide: Quadrants]]
+- [[Other Maps|Map guide: Everything Else]]
+
+### Development Contribution
 - [[Getting Started]]
 - [[Creating a new map]]
 - [[Using the Builders]]
@@ -18,10 +26,3 @@
 - [[Translating locales]]
 - [[Working with Settings]]
 - [[Adding Custom Scores]]
-
-### Map Guides
-- [[Diggy|Map guide: Diggy]]
-- [[Crashsite|Map guide: Crashsite]]
-- [[Tetris|Map guide: Tetris]]
-- [[Quadrants|Map guide: Quadrants]]
-- [[Other Maps|Map guide: Everything Else]]
