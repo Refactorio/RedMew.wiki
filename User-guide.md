@@ -21,6 +21,7 @@ To install the RedMew scenario [download the release file](https://github.com/Re
 > _Note2_: these locations are based on the default configuration [defined by
 factorio](https://wiki.factorio.com/Application_directory). If your installation is not default, you have to find your
 scenarios directory in another way.
+
 > _Note3_: Please make sure you keep the file structure intact, and not one level too deep! This means once you unzip (if zipped when downloaded), it should look like `\Factorio\Scenarios\RedMew\scenario files\`, with "RedMew" being the name of the scenario you downloaded (i.e. "Crashsite" if you chose Crash Site from the releases, "Diggy" if you chose Diggy, or "RedMew" if you chose the entire scenario)
 
 If you are using the RedMew scenario for a public-facing multi-player server, be sure to provide attribution back to github and keep links to the Discord, Patreon and website intact.
