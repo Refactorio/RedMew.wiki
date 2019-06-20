@@ -3,6 +3,7 @@
 ### Using RedMew
 - [[User guide]]
 - [[Navigating the config]]
+- [[Version History]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
