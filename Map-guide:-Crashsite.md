@@ -14,6 +14,9 @@ A current feature list is as follows:
 
 
 ## Changelog
+0.6.0
+* Burner inserter and chest added at spawn, outputting from furnace
+* Power poles at outposts which are destroyed now respawn after 60 seconds if laser turrets are in the area.
 
 0.5.3
 * Outposts are now randomly named after donators.
