@@ -76,7 +76,7 @@ The `/tp` command has 3 distinct uses:
 ##### Punishing  
 
 `/jail` and `/unjail` both take a `<name>` and place that player into a permissions group which prevents any action other than chatting.  
-`/probation <add|remove> <name>` adds or removes probation rank from a player. Probation restricts what players can do, such as never being allowed to use a deconstruction planner, not being allowed to use redmew `/commands`, etc.  
+`/probation <name>` and `/probation-remove <name>` adds or removes probation rank from a player. Probation restricts what players can do, such as never being allowed to use a deconstruction planner, not being allowed to use redmew `/commands`, etc.  
 `/purge <name>` removes a player's messages from the chat log (for cases of hate speech, etc.).  
 `/kick <name>` kicks the player from the server.  
 `/ban <name> <reason>` bans the player from the server. 
@@ -106,7 +106,7 @@ If a generic reason is given like "griefing" or "troll", it will likely be rever
 >  If you are changing ranks on the web panel, give the player a corresponding number: `probation = -10, guest = 0, auto_trusted = 10, regular = 20, admin = 30,`. 
 
 `/reward <target> <quantity> <reason>` example: `/reward Newcott 45 being a good guy`. This will print a message for all to see:  
-```plague006 has rewarded Newcott with 20 coins for being a good guy```  
+```plague006 has rewarded Newcott with 45 coins for being a good guy```  
 `destroy` Destroys the entity under your cursor (an entity being roughly defined as anything that gives you a tooltip on the right side of the screen)
 
 ##### Fun
