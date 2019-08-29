@@ -2,7 +2,7 @@
 
 ### July 28, 2019: Crashsite Desert
 Crashsite now comes with an optional desert preset, adding difficulty.
-
+Stay tuned for more editions (planets?) of crashsite in the future!
 ### June 20, 2019: Turret Time
 Auto fill for turrets
 \
