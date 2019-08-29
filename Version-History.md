@@ -1,5 +1,8 @@
 > ### September 1, 2019: Summer Scenes
 
+### July 28, 2019: Crashsite Desert
+Crashsite now comes with an optional desert preset, adding difficulty.
+
 ### June 20, 2019: Turret Time
 Auto fill for turrets
 \
