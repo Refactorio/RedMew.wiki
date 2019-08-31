@@ -414,7 +414,7 @@ Using a L shape
 ```lua
 -- creating the L shape
 local pre_shape = b.translate(b.rectangle(16, 8), 4, 0)
-pre_shape = b.add(pre_shape, b.rotate(pre_shape), math.pi/2)
+pre_shape = b.add(pre_shape, b.rotate(pre_shape, math.pi/2))
 
 --applying flip_x
 local shape = b.flip_x(pre_shape)
@@ -438,7 +438,7 @@ Using a rectangle rotated shape
 ```lua
 -- creating the L shape
 local pre_shape = b.translate(b.rectangle(16, 8), 4, 0)
-pre_shape = b.add(pre_shape, b.rotate(pre_shape), math.pi/2)
+pre_shape = b.add(pre_shape, b.rotate(pre_shape, math.pi/2))
 
 --applying flip_y
 local shape = b.flip_y(pre_shape)
