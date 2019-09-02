@@ -1019,7 +1019,7 @@ return map
 ## Builders.apply_effect
 
 ## Builders.manhattan_value
-Returns the product of the manhattan distance of the current coordinates from origo and a multiplier. A base number is added to this value <br>
+Returns the product of the manhattan distance of the current coordinates from origin and a multiplier. A base number is added to this value <br>
 Formula: `multiplier * (|x| + |y|) + base_value` <br>
 Laymans' term: the horizontal and vertical distances, between (0, 0) and a given point, added together <br>
 ![image](https://user-images.githubusercontent.com/44922798/52806591-acd7fe00-3089-11e9-9862-c94803634545.png)<br>
@@ -1044,7 +1044,7 @@ b.manhattan_value(500, 2) -- Always returns >= 500 | eg. coordinate (10, 10) giv
 
 ## Builders.euclidean_value
 **TBC** <br>
-Return the product of the euclidean distance of the current coordinates from origo and a multiplier. A base number is added to this value <br>
+Return the product of the euclidean distance of the current coordinates from origin and a multiplier. A base number is added to this value <br>
 Formula: `multiplier * sqrt(x^2 + y^2) + base_value` <br>
 Laymans' term: the diagonal distance from point (0, 0) to a given coordinate <br>
 ![image](https://user-images.githubusercontent.com/44922798/52806591-acd7fe00-3089-11e9-9862-c94803634545.png)<br>
