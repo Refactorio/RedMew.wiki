@@ -27,3 +27,4 @@
 - [[Translating locales]]
 - [[Working with Settings]]
 - [[Adding Custom Scores]]
+- [[Adding Cutscenes]]
