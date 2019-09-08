@@ -52,7 +52,7 @@ _Multiplayer Save Downloads available:_
 [Final Save Link]
 
 ## Antfarm
-<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/antfarm.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/antfarm_4096by4096.PNG" align="right" height="275" width="275" ></a>
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/antfarm.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/antfarm_4096by4096.PNG" align="right" height="250" width="250" ></a>
 
 Relive your childhood memories as an antfarm of belts and inserters comes to life, in Factorio!
 > Note: This map is not feature complete, although runs perfectly fine in its current state.
@@ -61,7 +61,7 @@ Relive your childhood memories as an antfarm of belts and inserters comes to lif
 * A good challenge for building in confined spaces.
 * The challenges of a ribbon world without the wasted space - styled by ants!
 
-_Difficulty Rating:_ **3/10**
+_Difficulty Rating:_ **4/10**
 \
 _Map Category:_ **Pattern Map Generation**
 \
@@ -78,6 +78,29 @@ _Multiplayer Save Downloads available:_
 [0.16.51 Final](https://redmew.com/saves?directory=public/final&file=antfarm_final.zip)
 
 ## Bacon Islands
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/bacon_islands.luaL"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/bacon_islands_1024by1024.png" align="right" height="250" width="250" ></a>
+
+Chew your way through resources and cook up a factory with some bacon strips! Enjoy the pig and ham themed resource patches - the circle of life, in Factorio.
+> Note: This map is not feature complete, although runs perfectly fine in its current state.
+
+* Infinite island world with bacon-strip shaped islands.
+* Pig and ham shaped resource patches.
+* Island strips connected with thin pieces of land.
+* Landfill is disabled.
+
+_Difficulty Rating:_ **5/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.36 Start](https://redmew.com/saves?directory=public/start&file=E.1736_bacon-islands_2019-05-05.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=bacon_islands_start.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=bacon_islands_final.zip)
 
 ## Beach
 
