@@ -14,6 +14,15 @@ A current feature list is as follows:
 
 
 ## Changelog
+[0.6.1](https://github.com/Refactorio/RedMew/pull/968) 
+* Big chemical outpost: magic crafts explosives rather than acid, +40% magic crafting rocket fuel.
+* Big circuit outpost: 10x magic crafting rocket control units.
+* Big copper outpost: now magic crafts low density structures.
+* Big gear outpost: magic crafts flying robot frames instead of engines, satellites instead of electric engines
+* Big iron outpost: 3.5x faster low density structures.
+* All of the gear factorys now sell all rail supplies.
+* Medium circuit outpost 5x advanced circuit output.
+
 0.6.0
 * Burner inserter and chest added at spawn, outputting from furnace
 * Power poles at outposts which are destroyed now respawn after 60 seconds if laser turrets are in the area.
