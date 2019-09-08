@@ -52,6 +52,30 @@ _Multiplayer Save Downloads available:_
 [Final Save Link]
 
 ## Antfarm
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/antfarm.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/antfarm_4096by4096.PNG" align="right" height="275" width="275" ></a>
+
+Relive your childhood memories as an antfarm of belts and inserters comes to life, in Factorio!
+> Note: This map is not feature complete, although runs perfectly fine in its current state.
+
+* An unpredictable mix of terrain and void walls renders many blueprints useless.
+* A good challenge for building in confined spaces.
+* The challenges of a ribbon world without the wasted space - styled by ants!
+
+_Difficulty Rating:_ **3/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.29 Start](https://redmew.com/saves?directory=public/start&file=gloomy_antfarm_2019-04-12.zip)
+\
+[0.16.50 Start](https://redmew.com/saves?directory=public/start&file=antfarm_start.zip)
+\
+[0.17.31 Final](https://redmew.com/saves?directory=public/final&file=gloomy_antfarm_2019-04-12_final.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=antfarm_final.zip)
 
 ## Bacon Islands
 
