@@ -14,8 +14,13 @@ A current feature list is as follows:
 
 
 ## Changelog
+
+[0.7.1](https://github.com/Refactorio/RedMew/pull/973)
+* Less trees for the crashsite desert preset.
+* Bug fixes due to removed/renamed prototypes
+
 [0.7.0](https://github.com/Refactorio/RedMew/pull/971)
-* Added support for multiple presets of crashsite
+* Added support for multiple presets of crashsite.
 * Created desert preset with added difficulty.
 
 [0.6.1](https://github.com/Refactorio/RedMew/pull/968) 
