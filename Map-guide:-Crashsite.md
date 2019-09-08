@@ -1,8 +1,10 @@
 Crash Site is a factorio scenario where you must capture outposts to keep the factory running, while being surrounded by natives who are less than pleased by your presence. 
 
-Crash Site has no special install instructions, just follow the [[User guide]]
+Crash Site has no special install instructions, just follow the [[User guide]].
 
 A current feature list is as follows:
+
+## Crash Site: Nauvis (base preset)
 - Outposts have enemy turrets defending them.
 - Outposts have loot and provide a steady stream of resources.
 - Outposts can be upgraded with coins to increase their output.
@@ -12,6 +14,10 @@ A current feature list is as follows:
 - Biters have more health and deal more damage.
 - Biters and spitters spawn on death of entities.
 
+### Crash Site: Desert (desert preset)
+- Sandy terrain
+- Less water
+- *Plus, all the features from Crash Site: Nauvis*
 
 ## Changelog
 
