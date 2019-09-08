@@ -24,8 +24,8 @@ A current feature list is as follows:
 * Medium circuit outpost 5x advanced circuit output.
 
 0.6.0
-* Burner inserter and chest added at spawn, outputting from furnace
-* Power poles at outposts which are destroyed now respawn after 60 seconds if laser turrets are in the area.
+* Burner inserter and chest added at spawn, outputting from furnace [Source]((https://github.com/Refactorio/RedMew/pull/961))
+* Power poles at outposts which are destroyed now respawn after 60 seconds if laser turrets are in the area. [Source](https://github.com/Refactorio/RedMew/pull/959)
 
 0.5.3
 * Outposts are now randomly named after donators.
