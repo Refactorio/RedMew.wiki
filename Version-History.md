@@ -1,4 +1,10 @@
-> ### September 1, 2019: Summer Scenes
+### September 1, 2019: Summer Scenes
+As summer fades away, we want to fade in something new: cutscenes!
+Currently implemented on Diggy (and coming to more maps soon) is a quick display of
+the map's features,how gameplay is different from vanilla, and where to get started. 
+You can opt to skip these with a /skip command and replay them with /replay. 
+A global toggle in the redmew settings bar will also be\nimplemented eventually.
+Let us know what you think, and what maps we should add this to next!
 
 ### July 28, 2019: Crashsite Desert
 Crashsite now comes with an optional desert preset, adding difficulty.
