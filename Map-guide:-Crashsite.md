@@ -14,6 +14,10 @@ A current feature list is as follows:
 
 
 ## Changelog
+[0.7.0](https://github.com/Refactorio/RedMew/pull/971)
+* Added support for multiple presets of crashsite
+* Created desert preset with added difficulty.
+
 [0.6.1](https://github.com/Refactorio/RedMew/pull/968) 
 * Big chemical outpost: magic crafts explosives rather than acid, +40% magic crafting rocket fuel.
 * Big circuit outpost: 10x magic crafting rocket control units.
@@ -24,7 +28,7 @@ A current feature list is as follows:
 * Medium circuit outpost 5x advanced circuit output.
 
 0.6.0
-* Burner inserter and chest added at spawn, outputting from furnace [Source]((https://github.com/Refactorio/RedMew/pull/961))
+* Burner inserter and chest added at spawn, outputting from furnace [Source](https://github.com/Refactorio/RedMew/pull/961)
 * Power poles at outposts which are destroyed now respawn after 60 seconds if laser turrets are in the area. [Source](https://github.com/Refactorio/RedMew/pull/959)
 
 0.5.3
