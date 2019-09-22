@@ -27,7 +27,7 @@ Not strictly enforced, but we appreciate if you try to remain consistent with ou
 sum = 1 + 2
 a, b = 1, 2
 if 1 < 2 then
-    game.print("Hi")
+    game.print('Hi')
 end
 ```
 
@@ -50,14 +50,14 @@ local function some_function()
 end
 
 local function say_hello()
-    game.print("Hello")
+    game.print('Hello')
 end
 ```
 
 * When creating a table over multiple lines, do not include a trailing comma after the last item.
 
 ```lua
-myTable ={
+my_table ={
     'item1',
     'item2',
     'item3'
