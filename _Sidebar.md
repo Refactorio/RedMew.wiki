@@ -18,7 +18,7 @@
 - [[Using the Builders]]
 - [[The data lifecycle]]
 - [[Common pitfalls and unexpected behaviours]]
-- [[Styleguide]]
+- [[Style guide]]
 - [[Redmew Surface]]
 - [[Best practices for performance]]
 - [[Logging, debugging, and linting]]
