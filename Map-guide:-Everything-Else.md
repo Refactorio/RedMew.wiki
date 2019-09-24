@@ -258,6 +258,45 @@ _Multiplayer Save Downloads available:_
 [0.16.51 Final](https://redmew.com/saves?directory=public/final&file=fractal_balls_final.zip)
 
 ## Fruit Loops
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/fruit_loops.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/fruit_loops_2048by2048.PNG" align="right" height="250" width="250" ></a>
+
+Colourful fruity loop ore filled islands in a sea of..... not milk.
+
+* Donut shaped islands populated with ores, stone, trees and.... WORMS!
+
+* A well balanced map which needs connecting of islands by landfill then careful removal of worms to open up new islands for exploitation.
+
+* The RedMew market and wise spending of coins eases strategic expansion.
+
+_Difficulty Rating:_ **5/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.50 Start](https://redmew.com/saves?directory=public/start&file=E.1750_fruit-loops_2019-06-20.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=fruit_loops_2019-02-25.zip)
+\ 
+[0.16.51 Start - Alternate A](https://redmew.com/saves?directory=public/start&file=fruit_loops_2018-12-31-start.zip)
+\
+[0.16.51 Start - Alternate B](https://redmew.com/saves?directory=public/start&file=fruit_loops_3_start.zip)
+\
+[0.16.51 Start - Dangerores](https://redmew.com/saves?directory=public/start&file=fruit_loops_dangerous_ores_start.zip)
+\
+[0.16.43 Start](https://redmew.com/saves?directory=public/start&file=fruit_loops_start.zip)
+\
+[0.17.54 Final](https://redmew.com/saves?directory=public/final&file=e.1754_fruit-loops_final_2019-07-07.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=fruit_loops_2019-02-25_final.zip)
+\
+[0.16.51 Final - Alternate A](https://redmew.com/saves?directory=public/old&file=20180301_FruitLoops.zip)
+\
+[0.16.51 Final - Alternate B](https://redmew.com/saves?directory=public/final&file=fruit_loops_3_final.zip)
+\
+[0.16.43 Final](https://redmew.com/saves?directory=public/final&file=fruit_loops_dangerous_ores_final.zip)
 
 ## Gears
 
