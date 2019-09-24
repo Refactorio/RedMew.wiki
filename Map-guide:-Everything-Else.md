@@ -231,6 +231,31 @@ _Multiplayer Save Downloads available:_
 ## Fish Islands
 
 ## Fractal Balls
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/fractal_balls.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/fractal_balls_8192by8192.PNG" align="right" height="250" width="250" ></a>
+
+Circular groups of ore islands linked by paths arranged in a fractal, expanding pattern.
+
+* A space limited start leads players to explore larger and larger rings of biter infested map.
+
+* Each ore patch upon its own island must be belted out to a production area or loaded on to trains.
+
+* This map encourages use of trains similar to RSO due to the spread out nature of the ores, with islands only accessible by bots encouraging the player to revisit exhausted ore areas later in the game to extract more resources.
+
+_Difficulty Rating:_ **5/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **Yes**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.49 Start](https://redmew.com/saves?directory=public/start&file=E.1749_fractal-balls_2019-06-16.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=fractal_balls_start.zip)
+\
+[0.17.50 Final](https://redmew.com/saves?directory=public/final&file=e.1750_fractal-balls_final_2019-06-19.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=fractal_balls_final.zip)
 
 ## Fruit Loops
 
