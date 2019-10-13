@@ -1,3 +1,4 @@
+
 This wiki entry is under construction.
 
 # [Work in progress] Guide on using the map_gen/shared/builders
@@ -802,6 +803,64 @@ Other `amount_function`s: <br>
 ## Builders.apply_entity
 
 ## Builders.apply_entities
+
+## Builders.remove_map_gen_entities_by_filter
+Removes map gen entities by filter
+
+`@param shape function` <br> `@param filter table` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered) for valid filters.<br>
+
+_Example_
+```lua
+local shape = b.rectangle(10, 10)
+
+shape = b.remove_map_gen_entities_by_filter(shape, {name = 'cliff'})
+```
+Removes all cliffs from the shape (In this example a 10 by 10 rectangle)
+
+## Builders.remove_entities_by_name
+Removes entities previously added by using one of the builders entity functions
+
+`@param shape function` <br> `@param names table or string` of entity names to remove, if only one entity it can be a string.<br>
+
+## Builders.remove_map_gen_resources
+Removes all resources from a shape
+
+`@param shape function` <br>
+
+_Example_
+```lua
+local shape = b.rectangle(10, 10)
+
+shape = b.remove_map_gen_resources(shape)
+```
+Removes all resources from the shape (In this example a 10 by 10 rectangle)
+
+## Builders.remove_map_gen_trees
+Removes all trees from a shape
+
+`@param shape function` <br>
+
+_Example_
+```lua
+local shape = b.rectangle(10, 10)
+
+shape = b.remove_map_gen_trees(shape)
+```
+Removes all trees from the shape (In this example a 10 by 10 rectangle)
+
+## Builders.remove_map_gen_enemies
+Removes all entities belonging to the `enemy` force from a shape
+Used to remove biters, spitters, worms and spawners from a shape
+
+`@param shape function` <br>
+
+_Example_
+```lua
+local shape = b.rectangle(10, 10)
+
+shape = b.remove_map_gen_enemies(shape)
+```
+Removes all entities belonging to the `enemy` force from the shape (In this example a 10 by 10 rectangle)
 
 ## Patterns
 | Function  | Description |
