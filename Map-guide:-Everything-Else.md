@@ -328,7 +328,31 @@ _Multiplayer Save Downloads available:_
 \
 [0.16.43 Final](https://redmew.com/saves?directory=public/final&file=fruit_loops_dangerous_ores_final.zip)
 
-## Gears
+## Gears 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/gears.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/gears_2048by2048.PNG" align="right" height="250" width="250" ></a>
+
+Am I inside an assembling machine?
+This is like a huge maze of never ending gears!
+\
+> Note: This map is not feature complete, although runs perfectly fine in its current state.
+
+* Gear-themed pattern map generation.
+
+_Difficulty Rating:_ **3/10**
+\
+_Map Category:_ **Pattern Map Generation**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.52 Start](https://redmew.com/saves?directory=public/start&file=E.1752_gears_2019-06-24.zip)
+\
+[0.16 Start](https://redmew.com/saves?directory=public/start&file=voidgears_start.zip)
+\
+[0.16 Final](https://redmew.com/saves?directory=public/final&file=voidgears_final.zip)
+\
+> Note: The final save for the 0.17.52 start is unavilable. 
 
 ## Goat
 
