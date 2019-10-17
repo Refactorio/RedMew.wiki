@@ -1,3 +1,10 @@
+### October 5, 2019 - Concrete Jungle
+New map where paving the world is required before you can start building a factory.
+
+New Changes - Upon killing a turret Combat robots will spawn and attack you. 
+They will follow you till you kill them. 
+Gun turret spawns defender, laser - destroyer, flame - distractor.
+
 ### September 1, 2019: Summer Scenes
 As summer fades away, we want to fade in something new: cutscenes!
 Currently implemented on Diggy (and coming to more maps soon) is a quick display of
