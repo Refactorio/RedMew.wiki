@@ -333,7 +333,7 @@ _Multiplayer Save Downloads available:_
 
 Am I inside an assembling machine?
 This is like a huge maze of never ending gears!
-\
+
 > Note: This map is not feature complete, although runs perfectly fine in its current state.
 
 * Gear-themed pattern map generation.
@@ -351,7 +351,7 @@ _Multiplayer Save Downloads available:_
 [0.16 Start](https://redmew.com/saves?directory=public/start&file=voidgears_start.zip)
 \
 [0.16 Final](https://redmew.com/saves?directory=public/final&file=voidgears_final.zip)
-\
+
 > Note: The final save for the 0.17.52 start is unavilable. 
 
 ## Goat
