@@ -382,6 +382,26 @@ _Multiplayer Save Downloads available:_
 
 ## Lines and Balls (and lines and squares)
 
+## Loading Screen
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/loading_screen.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/loading_screen_845x845.PNG" align="right" height="250" width="250" ></a>
+
+Did I, or did I not enter a server?
+Why am I still seeing the menu background???
+
+* Map Generation replicates the picture you see in the Factorio game menus. 
+
+_Difficulty Rating:_ **0/10**
+\
+_Map Category:_ **Image Replication**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.49 Start](https://redmew.com/saves?directory=public/start&file=E.1749_title-screen_2019-06-17.zip)
+\
+[0.17.50 Final](https://redmew.com/saves?directory=public/final&file=e.1750_loading-screen_final_2019-06-19.zip)
+
 ## Maltease Crossings
 
 ## Manhattan
