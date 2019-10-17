@@ -228,7 +228,37 @@ _Multiplayer Save Downloads available:_
 
 ## Factory
 
-## Fish Islands
+## Fish Islands 
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/fish_islands.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/fish_islands_2048by2048.PNG" align="right" height="250" width="250" ></a>
+
+What a lovely day for a fishing trip.
+I hope we brought enough Soy Sauce!
+
+* Fish islands are spread around in the water
+* The fishes heads contains high amount of resources
+* Someone placed worms around the lit of our soy sauce - exterminate them so we can enjoy our fish with some delicious soy sauce! (Not sponsered by Kikkoman)
+> (Kikkoman is a registered trademark under Kikkoman Corporation, Japan)
+
+_Difficulty Rating:_ **4/10**
+\
+_Map Category:_ **Pattern Map Generation, Islands**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.47 Start](https://redmew.com/saves?directory=public/start&file=E.1747_fish_islands_2019-06-10-deflated.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=fish_islands_2_start.zip)
+\
+[0.16 Start](https://redmew.com/saves?directory=public/start&file=fish_island_start.zip)
+\
+[0.17.47 Final](https://redmew.com/saves?directory=public/final&file=fish-islands-final.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=fish_islands_2_final.zip)
+\
+[0.16 Final](https://redmew.com/saves?directory=public/final&file=fish_islands_final.zip)
+
 
 ## Fractal Balls
 <a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/fractal_balls.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/fractal_balls_8192by8192.PNG" align="right" height="250" width="250" ></a>
