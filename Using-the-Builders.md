@@ -1,4 +1,5 @@
 
+
 This wiki entry is under construction.
 
 # [Work in progress] Guide on using the map_gen/shared/builders
@@ -807,7 +808,7 @@ Other `amount_function`s: <br>
 ## Builders.remove_map_gen_entities_by_filter
 Removes map gen entities by filter
 
-`@param shape function` <br> `@param filter table` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered) for valid filters.<br>
+`@param shape function` <br> `@param filter table` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_entities_filtered) for valid filters. (Area has no effect)<br>
 
 _Example_
 ```lua
@@ -821,6 +822,24 @@ Removes all cliffs from the shape (In this example a 10 by 10 rectangle)
 Removes entities previously added by using one of the builders entity functions
 
 `@param shape function` <br> `@param names table or string` of entity names to remove, if only one entity it can be a string.<br>
+
+## Builders.remove_map_gen_decoratives_by_filter
+Removes map gen decoratives by filter
+
+`@param shape function` <br> `@param filter table --optional` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives) for valid filters (Area has no effect). If no filter, it will remove all decoratives<br>
+
+_Example_
+```lua
+local shape = b.rectangle(10, 10)
+
+shape = b.remove_map_gen_decoratives_by_filter(shape)
+```
+Removes all decoratives from the shape (In this example a 10 by 10 rectangle)
+
+## Builders.remove_decoratives_by_name
+Removes decoratives previously added by using one of the builders decorative functions
+
+`@param shape function` <br> `@param names table or string` of decorative names to remove, if only one decorative it can be a string.<br>
 
 ## Builders.remove_map_gen_resources
 Removes all resources from a shape
