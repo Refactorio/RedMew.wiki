@@ -823,10 +823,10 @@ Removes entities previously added by using one of the builders entity functions
 
 `@param shape function` <br> `@param names table or string` of entity names to remove, if only one entity it can be a string.<br>
 
-## Builders.remove_map_gen_decoratives_by_filter
-Removes map gen decoratives by filter
+## Builders.remove_map_gen_decoratives
+Removes map gen decoratives
 
-`@param shape function` <br> `@param filter table --optional` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives) for valid filters (Area has no effect). If no filter, it will remove all decoratives<br>
+`@param shape function` <br> `@param optional_filter table --optional` see [https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives](https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.destroy_decoratives) for valid filters (Area has no effect). If no filter, it will remove all decoratives<br>
 
 _Example_
 ```lua
