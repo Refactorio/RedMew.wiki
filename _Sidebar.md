@@ -10,6 +10,7 @@
 - [[Crashsite|Map guide: Crashsite]]
 - [[Tetris|Map guide: Tetris]]
 - [[Quadrants|Map guide: Quadrants]]
+- [[Space Race|Map guide: Space Race]]
 - [[Other Maps|Map guide: Everything Else]]
 
 ### Development Contribution
