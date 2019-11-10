@@ -4,6 +4,7 @@
 - [[User guide]]
 - [[Navigating the config]]
 - [[Version History]]
+- [[Community Server Hosting]]
 
 ### Map Guides
 - [[Diggy|Map guide: Diggy]]
