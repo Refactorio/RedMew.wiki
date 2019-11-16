@@ -28,6 +28,7 @@
 
 ### Code Documentation
 - [[Redmew Surface]]
+- [[Utils Library]]
 - [[Translating locales]]
 - [[Working with Settings]]
 - [[Adding Custom Scores]]
