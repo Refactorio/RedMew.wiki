@@ -21,11 +21,13 @@
 - [[The data lifecycle]]
 - [[Common pitfalls and unexpected behaviours]]
 - [[Style guide]]
-- [[Redmew Surface]]
 - [[Best practices for performance]]
 - [[Logging, debugging, and linting]]
 - [[Dev environment]]
 - [[Factorio Map Converter]]
+
+### Code Documentation
+- [[Redmew Surface]]
 - [[Translating locales]]
 - [[Working with Settings]]
 - [[Adding Custom Scores]]
