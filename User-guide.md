@@ -40,3 +40,17 @@ You can turn features on or off via `config.lua` if desired.
 In Factorio click "Play" then "Scenarios", then under "User Scenarios" select "RedMew" or the specific map you downloaded and click "Create".
 
 > _Note:_ Nightly releases can sometimes be non-functional. If this is the case, either download the previous night's version or inquire on discord about the latest stable release.
+
+### Scenario Features
+
+The redmew scenario contains many GUI-based, command-based, and QOL changes to make for a better experience when playing or hosting Factorio. This is in addition to the map generation, and most features can be toggled on or off in the `config.lua` file. For details about what the various GUI buttons do, see our Imgur album at [LINK]. Details about commands can be found in our Command Wiki Page. 
+ 
+### Localization
+
+Many of the strings ingame support language localization, meaning text will be translated from English (the default language) into your native language, if your default language in Factorio has been changed. Translation progress varies by language. Our goal is to have full translations for most major languages, for the majority of text strings, by the end of 2020.  
+
+If you would like to help get the scenario translated into your native language or view the progress, then the [crowdin dashboard](https://crowdin.com/translate/redmew) is the best place to look. The raw localization are available in the `locale` folder, although if you wish to submit translations we recommend to do it through the crowdin portal instead of 
+a Pull Request. 
+
+### Contributing
+We love new contributors! If you are interested in helping create a new feature, new map, or anything else then our  [contributing guide](https://github.com/Refactorio/RedMew/blob/develop/CONTRIBUTING.md) is a good place to start. 
