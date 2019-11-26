@@ -2,7 +2,7 @@
 
 ### Using RedMew
 - [[User guide]]
-- [[Navigating the config]]
+- [[Config and Commands]]
 - [[Version History]]
 - [[Community Server Hosting]]
 
