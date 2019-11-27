@@ -366,6 +366,7 @@ _Multiplayer Save Downloads available:_
 <a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/grid_islands.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/grid_islands_2048by2048.PNG" align="right" height="250" width="250" ></a>
 
 Large islands linked by multiple land bridges for rails.
+> Note: Grid Islands *Rotated* is similar to the normal map, but with three changes: The map is rotated 45 degrees, there are 4 tracks instead of 2, and the island separation is larger.
 
 * Custom ore generation.
 * Square, circle and diamond islands.
