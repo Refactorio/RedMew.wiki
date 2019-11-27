@@ -362,6 +362,38 @@ _Multiplayer Save Downloads available:_
 
 ## Grid Bot Islands (and Grid Bot Islands Rotated)
 
+## Grid Islands (and Grid Islands Rotated)
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/grid_islands.lua"><img src="https://github.com/Refactorio/RedMew/blob/develop/map_gen/data/.map_previews/grid_islands_2048by2048.PNG" align="right" height="250" width="250" ></a>
+
+Large islands linked by multiple land bridges for rails.
+
+* Custom ore generation.
+* Square, circle and diamond islands.
+* Islands linked by causeways.
+* Encourages rail use to transport materials for manufacture.
+
+_Difficulty Rating:_ **5/10**
+\
+_Map Category:_ **Island Maps**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.17.68 Start](https://redmew.com/saves?directory=public/start&file=E.1768_grid-islands_2019-09-06.zip)
+\
+[0.17.54 (Rotated) Start](https://redmew.com/saves?directory=public/start&file=E.1754_grid-islands-rotated_2019-07-08.zip)
+\
+[0.16.51 Start](https://redmew.com/saves?directory=public/start&file=grid_islands_start.zip)
+\
+[0.16.51 (Rotated) Start](https://redmew.com/saves?directory=public/start&file=grid_islands_rotated_start.zip)
+\
+[0.17.55 Final](https://redmew.com/saves?directory=public/final&file=e.1755_grid-islands_2019-07-16.zip)
+\
+[0.16.51 Final](https://redmew.com/saves?directory=public/final&file=grid_islands_final.zip)
+\
+[0.16.51 (Rotated) Final](https://redmew.com/saves?directory=public/final&file=grid_islands_rotated_final.zip)
+
 ## Hearts
 
 ## Hilbert Sand Trap
