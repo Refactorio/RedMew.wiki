@@ -155,9 +155,12 @@ Note: Register all individual cutscenes.
 ```
 
 ## Other things to consider and FAQ.
-This is a relatively new feature hop on over on our Discord at Redmew.com/discord for any questions.  
 
-For a multi-surface cutscene, it is important to generate your new surface before teleporting to it.  
+**Don't forget to print this line to intimate the player about restarting the cutscene at all the possible ends of your cutscene.**
+`player.print({'crashsite.replay_cutscene', '/replay'}, Color.yellow)`
+
+**For a multi-surface cutscene, it is important to generate your new surface in your scenario file before teleporting to it.**  
+ 
 on_init()
 ```
         game.create_surface('cutscene', default_map_gen_settings)
