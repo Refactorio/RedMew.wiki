@@ -141,12 +141,12 @@ Note: Repeat No. 2 for a multi-surface cutscene.
 
 
 ```
-3. 	Cutscene.register_cutscene(identifier: any, waypoints: any, func: number, terminate_func: number)
+3. 	Cutscene.register_cutscene(identifier, waypoints, func, terminate_func)
 ```
 
 Note: Register all individual cutscenes.
 
-	function Public.register_replay(identifier: string, final_transition_time: number)
+	function Public.register_replay(identifier, final_transition_time)
 
 ```
 4.	Initialize the cutscene in your scenario.
@@ -155,8 +155,22 @@ Note: Register all individual cutscenes.
 ```
 
 ## Other things to consider and FAQ.
-This is a relatively new feature hop on over on our Discord at Redmew.com/discord for any questions.
+This is a relatively new feature hop on over on our Discord at Redmew.com/discord for any questions.  
 
+For a multi-surface cutscene, it is important to generate your new surface before teleporting to it.  
+on_init()
+```
+        game.create_surface('cutscene', default_map_gen_settings)
+	game.surfaces.cutscene.always_day = true
+        game.surfaces.cutscene.request_to_generate_chunks({0,0}, 2)
+        game.surfaces.cutscene.force_generate_chunk_requests()
+        cutscene_outpost() --fuctions that build structures on your new surface
+        Cutscene.on_init()
+```
+on_load()
+```
+        Cutscene.on_load() --Just run the cutscene as the surface has already been generated
+```  
 ## Examples
 At the time of writing this doc, there are two scenarios in which the cutscenes are implemented - Diggy and Crashsite.
 When making any cutscene these two should be used as a reference. Diggy implementation has a single surface cutscene and Crashsite has a dual surface cutscene. 
