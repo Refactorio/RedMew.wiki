@@ -146,7 +146,9 @@ Note: Repeat No. 2 for a multi-surface cutscene.
 
 Note: Register all individual cutscenes.
 
-	function Public.register_replay(identifier, final_transition_time)
+`	function Public.register_replay(identifier, final_transition_time)`
+
+Note: Include this function if you want /replay to be enabled.
 
 ```
 4.	Initialize the cutscene in your scenario.
@@ -156,7 +158,8 @@ Note: Register all individual cutscenes.
 
 ## Other things to consider and FAQ.
 
-**Don't forget to print this line to intimate the player about restarting the cutscene at all the possible ends of your cutscene.**
+**If replay function is registered; make sure to print this line to intimate the player about restarting the cutscene at all the possible ends of your cutscene.**
+
 `player.print({'crashsite.replay_cutscene', '/replay'}, Color.yellow)`
 
 **For a multi-surface cutscene, it is important to generate your new surface in your scenario file before teleporting to it.**  
@@ -174,6 +177,13 @@ on_load()
 ```
         Cutscene.on_load() --Just run the cutscene as the surface has already been generated
 ```  
+**Some other properties**
+* /replay cannot be run when a player is waiting to respawn. 
+* In case of a multi-surface cutscene if a player dies during an active cutscene further cutscenes will seize and run terminate_function of the cutscene in which the player died.
+* Some elements in rendering.lua are linked to the zoom level defined in the waypoints table.
+
+_Note: The above points can be circumvented by writing your own custom code into your scenario. Requires good understanding of cutscene_controller.lua_
+
 ## Examples
 At the time of writing this doc, there are two scenarios in which the cutscenes are implemented - Diggy and Crashsite.
 When making any cutscene these two should be used as a reference. Diggy implementation has a single surface cutscene and Crashsite has a dual surface cutscene. 
