@@ -6,13 +6,14 @@
 - [[Version History]]
 - [[Community Server Hosting]]
 
-### Map Guides
+### Map Guides and General Documentation
 - [[Diggy|Map guide: Diggy]]
 - [[Crashsite|Map guide: Crashsite]]
 - [[Tetris|Map guide: Tetris]]
 - [[Quadrants|Map guide: Quadrants]]
 - [[Space Race|Map guide: Space Race]]
 - [[Other Maps|Map guide: Everything Else]]
+- [[2019 Year in Review]]
 
 ### Development Contribution
 - [[Getting Started]]
