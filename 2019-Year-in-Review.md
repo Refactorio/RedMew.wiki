@@ -320,9 +320,9 @@ In the last week, we've been celebrating the holidays with our yearly **Christma
 > A great map to cap off a great year.
 ## TLDR
 
-* We released a bunch of features, and made substantial additions to several maps in the portfolio that now includes over 100 unique files! The scenario was updated to 0.17 and is now relatively stable.
+* We released a bunch of features, and made substantial additions to several maps in the portfolio that now includes over 100 unique files! The scenario was updated to 0.17 and is now relatively stable, even with substantial additions to core maps like [Diggy](https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Diggy) and [Crashsite](https://github.com/Refactorio/RedMew/wiki/Map-guide%3A-Crashsite)
 * There will be a larger focus on documentation, [translation](https://crowdin.com/project/redmew), and bringing existing ideas in our [roadmap](https://github.com/Refactorio/RedMew/projects/10) to fruition, setting us up for success in 2020.
-* Stay tuned for events, we will be doing MMOs more often leading up to the release of Factorio in September!
+* Stay tuned for events, we will be doing MMOs more often leading up to the release of Factorio in September! _In fact, there's an event this Wednesday (the 1st of Jan) at 20:20 UTC, a Space Race MMO. We hope to see you there!_
 * And last but certainly not least, a massive **thank you** to all of our [patreon](https://patreon.com/redmew) supporters who make it possible to host servers 24/7, to all our staff who keep things running behind the scenes, and to our growing community, who gives us the inspiration to keep working hard on making a better scenario for everyone. We couldn't do it without you.
 
 Here's to 2020! 🥂
