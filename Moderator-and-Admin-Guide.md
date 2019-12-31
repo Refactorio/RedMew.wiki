@@ -233,7 +233,6 @@ for index, enemy in pairs(game.player.surface.find_entities_filtered{force ='ene
 end  
 ```  
 Disable pollution on the map:
-```/c for _, surface in pairs(game.surfaces) do
-  surface.clear_pollution()
-end
-game.map_settings.pollution.enabled = false```
+```/dc game.player.surface.clear_pollution()```
+and then
+```/dc game.map_settings.pollution.enabled = false```
