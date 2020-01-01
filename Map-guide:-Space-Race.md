@@ -1,4 +1,4 @@
- ## Space Race: Reach space through strategy focused PVP.
+# Space Race: Reach space through strategy focused PVP.
 Direct and indirect PVP with safe zones and PVP areas. 
 
 ## Objective:
@@ -28,5 +28,8 @@ Direct and indirect PVP with safe zones and PVP areas.
         - Capture the Flag
         - Team Death Match (Lol. NO)
 
-Current Version: v0.4.5
+Current Version: v0.4.7
 (better wiki coming soon)
+
+### Gameplay Documentation
+
