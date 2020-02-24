@@ -17,6 +17,7 @@
 
 ### Development Contribution
 - [[Getting Started]]
+- [[Git Workflow]]
 - [[Creating a new map]]
 - [[Using the Builders]]
 - [[The data lifecycle]]
