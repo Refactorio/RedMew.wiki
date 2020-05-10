@@ -151,6 +151,31 @@ _Multiplayer Save Downloads available:_
 
 ## Connected Dots
 
+## Concrete Jungle
+<a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/concrete_jungle.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/concrete_jungle.png" align="right" height="250" width="250" ></a>
+
+Extensive underground mining has resulted in brittle soil.
+New regulations requires that heavy objects are placed
+on top of proper materials, to support the ground!
+> TLDR: You cannot place certain items without concrete underneath!
+
+![](https://i.imgur.com/52NgVDM.png)
+![](https://i.imgur.com/8YPoZLT.png)
+_Difficulty Rating:_ **5/10**
+\
+_Map Category:_ **Challenge Maps**
+\
+_Singleplayer Compensations?_ **No**
+
+_Multiplayer Save Downloads available:_ 
+\
+[0.18.17 Start](https://redmew.com/saves?directory=public/start&file=E.1817_concrete-jungle_2020-04-02.zip)
+\
+[0.17.69 Start](https://redmew.com/saves?directory=public/start&file=S.1769_concrete-jungle_2019-10-05.zip)
+\
+[0.17.69 Final](https://redmew.com/saves?directory=public/final&file=s.1769_concrete-jungle_final_2019-10-14.zip)
+
+
 ## Contra Spiral 
 
 <a href="https://github.com/Refactorio/RedMew/blob/develop/map_gen/maps/contra_spiral.lua"><img src="https://raw.githubusercontent.com/Refactorio/RedMew/develop/map_gen/data/.map_previews/contra_spiral2048by2048.PNG" align="right" height="250" width="250" ></a>
