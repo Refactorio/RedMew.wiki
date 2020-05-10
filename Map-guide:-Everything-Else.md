@@ -161,6 +161,7 @@ on top of proper materials, to support the ground!
 
 ![](https://i.imgur.com/52NgVDM.png)
 ![](https://i.imgur.com/8YPoZLT.png)
+
 _Difficulty Rating:_ **5/10**
 \
 _Map Category:_ **Challenge Maps**
