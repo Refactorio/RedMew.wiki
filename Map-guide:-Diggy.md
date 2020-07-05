@@ -23,7 +23,7 @@ make it 6.
 ## How to start Diggy for Single-player mode
 
 #### Step 0
-If you wish to play Diggy Factorio 0.18.x (experimental) then ensure that you have downloaded the latest Redmew scenario code (after 2/15/20).  If you wish to remain on Factorio 0.17.x stable (and had previously downloaded Redmew scenario code or have a saved game prior to 2/15/20) then do not update as the latest version does not appear to be backward compatible.  A mismatch in either case has been known to cause particle effects not being displayed which indirectly causes issues with bot mining, reduced alien spawns and inconsistent ceiling collapses.    
+If you wish to play Diggy first ensure that you have downloaded and installed the latest Factorio 0.18.x (experimental) release.  Diggy will not work properly on earlier releases.    
 
 #### Step 1
 Follow the instructions from the [[User guide]] until you're about to play the map.
