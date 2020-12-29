@@ -173,17 +173,17 @@ If you're not sure if you're doing the right thing, it is best to ask rather tha
 
 ##### Advanced server stuff and LUA scripts to help with griefing or server issues  
 
-As an admin on the server you can run LUA via the console. The LUA comes after either `/c`, `/sc`, `/silent-command`, `/command` and `/dc`.
+As an admin on the server you can run LUA via the console. The LUA comes after either `/c`, `/sc`, `/silent-command`, `/command` and `/sc`.
 `/c` (and `/command`) will print the command and potential errors for all to see. 
 `/sc` (and `/silent-command`) will not print the command, but will show potential errors to all users.
-While `/dc` will keep the command (and any errors) silent/so only you can see it.
-It is adviced to only use `/dc` to spare you any embarrassment.
+While `/sc` will keep the command (and any errors) silent/so only you can see it.
+It is adviced to only use `/sc` to spare you any embarrassment.
 
 This bit of LUA will scan all players' inventory for the first item in your quickbar and give you a list of everyone who has more than the `threshold` as well as the quantity they have.  
 This can be useful if, for example, all the U-235 goes missing. You can run this command and if a player has it in their inventory it will tell you that. You should edit the number beside `threshold` to match the quantity you're searching for. You can also leave  
 slot 1 of your quickbar (no matter if you swap your quickbars with x, slot 1 is always the top-left slot) empty and instead search for an explicit item by changing `logistic-robot` to whateter item you're searching for.  
 ```lua  
-/dc
+/sc
 local item = "logistic-robot"  
 local threshold = 200  
 if (game.player.get_inventory(defines.inventory.player_quickbar)[1].valid_for_read) then  
@@ -212,7 +212,7 @@ You can find all items and technologies in the wiki: https://wiki.factorio.com/
 
 Remove all corpses:  
 ```lua  
-/dc
+/sc
 for _, corpse in pairs(game.player.surface.find_entities_filtered{type='corpse'}) do  
   corpse.destroy()  
 end  
@@ -220,12 +220,12 @@ end
 
 Kill all enemy units:  
 ```lua  
-/dc game.forces.enemy.kill_all_units()  
+/sc game.forces.enemy.kill_all_units()  
 ```  
 
 Kill 20% of all spawners:  
 ```lua  
-/dc  
+/sc  
 for index, enemy in pairs(game.player.surface.find_entities_filtered{force ='enemy'}) do  
   if index %5==0 then  
     enemy.destroy()  
@@ -233,6 +233,6 @@ for index, enemy in pairs(game.player.surface.find_entities_filtered{force ='ene
 end  
 ```  
 Disable pollution on the map:
-```/dc game.player.surface.clear_pollution()```
+```/sc game.player.surface.clear_pollution()```
 and then
-```/dc game.map_settings.pollution.enabled = false```
+```/sc game.map_settings.pollution.enabled = false```
