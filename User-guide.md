@@ -31,8 +31,12 @@ If you downloaded RedMew.zip this next step applies to you. If you downloaded a 
 #### Step 3 - Select map
 Edit `map_selection.lua` to the map of your choice. You can find all our maps in the `map_gen/maps` folder.  
 You can find previews of many maps in [map_gen/data/.map_previews](https://github.com/Refactorio/RedMew/tree/develop/map_gen/data/.map_previews).
-> Please note that the file must be renamed from `map_selection.SAMPLE.lua` to `map_selection.lua` in order for the scenario to load your desired map. 
+> Please note that the file must be renamed from `map_selection.SAMPLE.lua` to `map_selection.lua` in order for the scenario to load your desired map.
 
+It is also possible to select a preset for some scenarios 
+
+- ` return require 'map_gen.maps.danger_ores.presets.terraforming_danger_ore'` 
+- ` return require 'map_gen.maps.crash_site.presets.arrakis'`
 #### Step 4 - Customize
 You can turn features on or off via `config.lua` if desired.
 
