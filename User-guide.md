@@ -8,7 +8,7 @@ Please make sure you are on the Factorio latest **stable** branch. Loading our s
 
 #### Step 1 - Download
 
-To install the RedMew scenario [download the release file](https://github.com/Refactorio/RedMew/releases) and take the next step based on your Operating System.
+To install the RedMew scenario download [the release file](https://github.com/Refactorio/RedMew/releases) (or [the full repository](https://github.com/Refactorio/RedMew/archive/refs/heads/develop.zip) for the most up-to-date version) and take the next step based on your Operating System.
 
 #### Step 2 - Extract
 
@@ -22,7 +22,7 @@ To install the RedMew scenario [download the release file](https://github.com/Re
 factorio](https://wiki.factorio.com/Application_directory). If your installation is not default, you have to find your
 scenarios directory in another way.
 
-> _Note3_: Please make sure you keep the file structure intact, and not one level too deep! This means once you unzip (if zipped when downloaded), it should look like `\Factorio\Scenarios\RedMew\<contents of the downloaded archive>\`.
+> _Note3_: Please make sure you keep the file structure intact, and not one level too deep! This means once you unzip (if zipped when downloaded), it should look like `\Factorio\Scenarios\RedMew\<scenario files including the control.lua>\`.
 
 If you are using the RedMew scenario for a public-facing multi-player server, be sure to provide attribution back to github and keep links to the Discord, Patreon and website intact.
 
