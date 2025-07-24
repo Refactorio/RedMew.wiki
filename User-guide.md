@@ -8,7 +8,7 @@ Please make sure you are on the Factorio latest **stable** branch. Loading our s
 
 #### Step 1 - Download
 
-To install the RedMew scenario download [the release file](https://github.com/Refactorio/RedMew/releases) (or [the full repository](https://github.com/Refactorio/RedMew/archive/refs/heads/develop.zip) for the most up-to-date version) and take the next step based on your Operating System.
+To install the latest RedMew scenario download the [full repository](https://github.com/Refactorio/RedMew/archive/refs/heads/develop.zip) for the most up-to-date version) and take the next step based on your Operating System.
 
 #### Step 2 - Extract
 
